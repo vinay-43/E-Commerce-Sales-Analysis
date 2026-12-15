@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Ship_Date,Customer_ID,Customer_Name,Segment,State,City,Region,Product_ID,Category,Sub_Category,Product_Name,Sales,Quantity,Discount,Profit,Payment_Mode
+ORD-00001,10-06-2025,13-06-2025,CUST-002,Diya Reddy,Corporate,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,1440,5,0.1,77.52,Cash on Delivery
+ORD-00002,14-10-2025,18-10-2025,CUST-009,Arjun Das,Consumer,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,304,1,0.05,35.46,Cash on Delivery
+ORD-00003,28-10-2025,01-11-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,540,3,0,86.9,UPI
+ORD-00004,19-08-2025,20-08-2025,CUST-011,Reyansh Mehta,Corporate,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,1216,4,0.05,287.75,Cash on Delivery
+ORD-00005,13-03-2025,16-03-2025,CUST-009,Arjun Das,Small Business,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,77.62,Net Banking
+ORD-00006,20-12-2025,23-12-2025,CUST-012,Kiara Joshi,Small Business,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,228,2,0.05,31.1,UPI
+ORD-00007,23-06-2025,25-06-2025,CUST-006,Saanvi Gupta,Consumer,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,264.45,Cash on Delivery
+ORD-00008,25-04-2025,30-04-2025,CUST-008,Myra Singh,Small Business,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,510,5,0.15,53.55,Credit Card
+ORD-00009,21-02-2025,26-02-2025,CUST-003,Ishaan Kumar,Small Business,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,120,1,0,24.89,Net Banking
+ORD-00010,12-10-2025,16-10-2025,CUST-006,Saanvi Gupta,Consumer,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,324,3,0.1,20.4,UPI
+ORD-00011,21-06-2025,27-06-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,47.26,Debit Card
+ORD-00012,21-04-2025,25-04-2025,CUST-002,Diya Reddy,Consumer,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,3325,1,0.05,284.01,Debit Card
+ORD-00013,27-03-2025,01-04-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,48.92,Net Banking
+ORD-00014,14-10-2025,20-10-2025,CUST-002,Diya Reddy,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,13300,4,0.05,2730.54,UPI
+ORD-00015,02-02-2025,07-02-2025,CUST-005,Vihaan Rao,Small Business,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,2470,4,0.05,184.64,Debit Card
+ORD-00016,12-09-2025,15-09-2025,CUST-012,Kiara Joshi,Small Business,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3420,3,0.05,351.58,Net Banking
+ORD-00017,01-02-2025,04-02-2025,CUST-008,Myra Singh,Corporate,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,3840,1,0.2,774.59,Net Banking
+ORD-00018,20-12-2025,22-12-2025,CUST-006,Unknown,Small Business,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,7920,4,0.1,988.99,Credit Card
+ORD-00019,26-11-2025,27-11-2025,CUST-001,Aarav Sharma,Small Business,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,400.29,Debit Card
+ORD-00020,09-11-2025,10-11-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,52200,4,0.1,6338.05,Net Banking
+ORD-00021,26-08-2025,30-08-2025,CUST-002,Diya Reddy,Consumer,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,8.69,Debit Card
+ORD-00022,22-02-2025,27-02-2025,CUST-003,Ishaan Kumar,Consumer,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,1980,1,0.1,136.85,Cash on Delivery
+ORD-00023,07-05-2025,11-05-2025,CUST-012,Kiara Joshi,Corporate,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,10500,3,0,2537.97,Debit Card
+ORD-00024,31-01-2025,02-02-2025,CUST-006,Saanvi Gupta,Consumer,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,912,3,0.05,209.82,Debit Card
+ORD-00025,08-04-2025,14-04-2025,CUST-007,Aditya Nair,Consumer,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,11160,2,0.1,1370.25,UPI
+ORD-00026,24-11-2025,28-11-2025,CUST-005,Vihaan Rao,Corporate,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,288,1,0.1,16.33,Net Banking
+ORD-00027,29-08-2025,03-09-2025,CUST-002,Diya Reddy,Corporate,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,366.88,Cash on Delivery
+ORD-00028,14-01-2025,15-01-2025,CUST-012,Kiara Joshi,Corporate,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,41325,3,0.05,8614.52,Cash on Delivery
+ORD-00029,14-12-2025,18-12-2025,CUST-012,Kiara Joshi,Small Business,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,3960,2,0.1,341.32,Cash on Delivery
+ORD-00030,17-01-2025,19-01-2025,CUST-003,Ishaan Kumar,Consumer,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,2880,3,0.2,571.21,Net Banking
+ORD-00031,23-11-2025,24-11-2025,CUST-011,Reyansh Mehta,Corporate,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1350,3,0,275.94,Net Banking
+ORD-00032,04-02-2025,09-02-2025,CUST-005,Vihaan Rao,Small Business,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,19200,4,0,4557.36,Credit Card
+ORD-00033,31-10-2025,06-11-2025,CUST-001,Aarav Sharma,Small Business,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,203.85,Cash on Delivery
+ORD-00034,24-04-2025,30-04-2025,CUST-001,Aarav Sharma,Corporate,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,46400,4,0.2,5574.88,UPI
+ORD-00035,25-03-2025,27-03-2025,CUST-012,Kiara Joshi,Consumer,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,34.73,Debit Card
+ORD-00036,01-08-2025,04-08-2025,CUST-012,Kiara Joshi,Consumer,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,102,1,0.15,17.4,Net Banking
+ORD-00037,15-02-2025,19-02-2025,CUST-010,Aadhya Iyer,Consumer,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,5700,5,0.05,585.33,Debit Card
+ORD-00038,15-12-2025,19-12-2025,CUST-007,Aditya Nair,Corporate,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,288,2,0.2,7.19,Debit Card
+ORD-00039,08-02-2025,13-02-2025,CUST-002,Diya Reddy,Consumer,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,40.31,Debit Card
+ORD-00040,21-10-2025,24-10-2025,CUST-003,Ishaan Kumar,Corporate,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,4590,3,0.15,142.6,UPI
+ORD-00041,18-10-2025,21-10-2025,CUST-004,Ananya Patel,Small Business,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,576,2,0.1,89.97,Cash on Delivery
+ORD-00042,31-05-2025,01-06-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,342,2,0.05,59.13,Cash on Delivery
+ORD-00043,01-04-2025,03-04-2025,CUST-004,Ananya Patel,Small Business,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,11160,2,0.1,2213.18,UPI
+ORD-00044,05-08-2025,08-08-2025,CUST-011,Reyansh Mehta,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,552.5,1,0.15,49.49,UPI
+ORD-00045,02-03-2025,03-03-2025,CUST-011,Reyansh Mehta,Corporate,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,263.15,UPI
+ORD-00046,05-03-2025,10-03-2025,CUST-009,Arjun Das,Small Business,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,100.12,Credit Card
+ORD-00047,04-07-2025,09-07-2025,CUST-010,Aadhya Iyer,Corporate,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,9350,5,0.15,338.42,UPI
+ORD-00048,02-04-2025,06-04-2025,CUST-011,Reyansh Mehta,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,41325,3,0.05,2163.4,Credit Card
+ORD-00049,07-02-2025,08-02-2025,CUST-012,Kiara Joshi,Small Business,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,17500,5,0,4111.95,UPI
+ORD-00050,26-11-2025,28-11-2025,CUST-011,Reyansh Mehta,Corporate,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,1912.5,5,0.15,350.74,Net Banking
+ORD-00051,19-02-2025,24-02-2025,CUST-008,Myra Singh,Small Business,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,864,3,0.1,178.43,Debit Card
+ORD-00052,22-08-2025,24-08-2025,CUST-010,Aadhya Iyer,Consumer,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,9600,2,0,1397.52,Debit Card
+ORD-00053,15-05-2025,19-05-2025,CUST-008,Myra Singh,Consumer,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,29000,2,0,3650.89,Net Banking
+ORD-00054,13-12-2025,18-12-2025,CUST-003,Ishaan Kumar,Corporate,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,10450,5,0.05,1130.4,Debit Card
+ORD-00055,27-08-2025,29-08-2025,CUST-012,Kiara Joshi,Consumer,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,2025,5,0.1,327.21,Credit Card
+ORD-00056,15-03-2025,19-03-2025,CUST-003,Ishaan Kumar,Small Business,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,408,4,0.15,22,Net Banking
+ORD-00057,22-09-2025,26-09-2025,CUST-008,Myra Singh,Small Business,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,960,1,0.2,45.58,Cash on Delivery
+ORD-00058,05-08-2025,08-08-2025,CUST-003,Ishaan Kumar,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,1088,4,0.15,235.78,Credit Card
+ORD-00059,04-02-2025,08-02-2025,CUST-009,Arjun Das,Consumer,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,117.35,Debit Card
+ORD-00060,10-07-2025,15-07-2025,CUST-006,Saanvi Gupta,Consumer,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,21080,4,0.15,2654.62,Debit Card
+ORD-00061,13-02-2025,18-02-2025,CUST-002,Diya Reddy,Small Business,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,326.83,Debit Card
+ORD-00062,02-09-2025,07-09-2025,CUST-012,Kiara Joshi,Corporate,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,544,2,0.15,97.92,Credit Card
+ORD-00063,25-04-2025,27-04-2025,CUST-010,Aadhya Iyer,Corporate,West Bengal,Kolkata,East,P-005,Furniture,Chairs,Office Chair,4800,1,0,1138.68,Debit Card
+ORD-00064,24-09-2025,26-09-2025,CUST-009,Arjun Das,Corporate,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,11520,3,0.2,2028.21,Debit Card
+ORD-00065,27-12-2025,28-12-2025,CUST-002,Diya Reddy,Consumer,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,15360,4,0.2,671.17,Cash on Delivery
+ORD-00066,14-02-2025,17-02-2025,CUST-011,Reyansh Mehta,Consumer,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,486,3,0.1,18.21,Debit Card
+ORD-00067,18-04-2025,24-04-2025,CUST-009,Arjun Das,Corporate,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,912,3,0.05,93.83,Cash on Delivery
+ORD-00068,10-02-2025,13-02-2025,CUST-009,Arjun Das,Small Business,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,1360,5,0.15,114.62,Cash on Delivery
+ORD-00069,31-12-2025,01-01-2026,CUST-001,Aarav Sharma,Small Business,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,4320,4,0.1,229.34,Cash on Delivery
+ORD-00070,29-03-2025,01-04-2025,CUST-011,Reyansh Mehta,Consumer,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,552.5,1,0.15,37.1,Cash on Delivery
+ORD-00071,14-01-2025,15-01-2025,CUST-004,Ananya Patel,Small Business,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,30.81,Cash on Delivery
+ORD-00072,07-11-2025,09-11-2025,CUST-012,Kiara Joshi,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,12325,1,0.15,2625.95,Net Banking
+ORD-00073,02-11-2025,05-11-2025,CUST-011,Reyansh Mehta,Small Business,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,120,1,0,9,Debit Card
+ORD-00074,18-08-2025,19-08-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,600,5,0,118.15,UPI
+ORD-00075,17-09-2025,21-09-2025,CUST-001,Aarav Sharma,Consumer,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,9900,5,0.1,454.41,Net Banking
+ORD-00076,19-11-2025,22-11-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,177.69,UPI
+ORD-00077,17-06-2025,21-06-2025,CUST-005,Vihaan Rao,Corporate,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,968.65,UPI
+ORD-00078,20-04-2025,23-04-2025,CUST-003,Ishaan Kumar,Corporate,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,4860,3,0.1,801.15,Cash on Delivery
+ORD-00079,05-07-2025,10-07-2025,CUST-002,Diya Reddy,Small Business,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3420,3,0.05,226.89,UPI
+ORD-00080,22-04-2025,26-04-2025,CUST-012,Kiara Joshi,Small Business,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,961.84,Debit Card
+ORD-00081,21-03-2025,27-03-2025,CUST-002,Diya Reddy,Consumer,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,14400,3,0,823.85,Debit Card
+ORD-00082,24-03-2025,25-03-2025,CUST-006,Saanvi Gupta,Corporate,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,16740,3,0.1,2936.2,Net Banking
+ORD-00083,26-04-2025,28-04-2025,CUST-008,Myra Singh,Corporate,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,648,4,0.1,78.59,Net Banking
+ORD-00084,07-07-2025,12-07-2025,CUST-007,Aditya Nair,Small Business,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,16320,4,0.15,3455.13,Debit Card
+ORD-00085,19-10-2025,21-10-2025,CUST-009,Arjun Das,Consumer,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,5950,2,0.15,751.65,UPI
+ORD-00086,04-11-2025,09-11-2025,CUST-001,Aarav Sharma,Corporate,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,75.94,UPI
+ORD-00087,29-09-2025,05-10-2025,CUST-009,Arjun Das,Corporate,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,1870,1,0.15,371.77,Credit Card
+ORD-00088,08-08-2025,13-08-2025,CUST-009,Arjun Das,Consumer,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1140,1,0.05,266.97,Cash on Delivery
+ORD-00089,24-04-2025,29-04-2025,CUST-006,Saanvi Gupta,Small Business,Delhi,Unknown,North,P-010,Office Supplies,Paper,A4 Paper Ream,1152,4,0.1,129.68,Net Banking
+ORD-00090,18-03-2025,23-03-2025,CUST-005,Vihaan Rao,Corporate,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,162.2,Cash on Delivery
+ORD-00091,22-07-2025,24-07-2025,CUST-012,Kiara Joshi,Corporate,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,7200,5,0.2,347.9,Debit Card
+ORD-00092,30-01-2025,05-02-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,18240,4,0.05,2487.3,UPI
+ORD-00093,28-11-2025,04-12-2025,CUST-004,Ananya Patel,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,14500,1,0,1571.97,Debit Card
+ORD-00094,30-06-2025,01-07-2025,CUST-012,Kiara Joshi,Small Business,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,39.37,Net Banking
+ORD-00095,02-09-2025,07-09-2025,CUST-007,Aditya Nair,Small Business,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,88.79,Debit Card
+ORD-00096,05-11-2025,07-11-2025,CUST-011,Reyansh Mehta,Corporate,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,12240,3,0.15,2422.33,Debit Card
+ORD-00097,03-08-2025,04-08-2025,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,336.97,Debit Card
+ORD-00098,26-05-2025,01-06-2025,CUST-007,Aditya Nair,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,5400,5,0.1,380.71,Credit Card
+ORD-00099,10-01-2025,14-01-2025,CUST-004,Ananya Patel,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,68875,5,0.05,7163.48,Debit Card
+ORD-00100,12-04-2025,14-04-2025,CUST-007,Aditya Nair,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,541.39,Net Banking
+ORD-00101,05-10-2025,09-10-2025,CUST-011,Reyansh Mehta,Corporate,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,27900,5,0.1,6351.22,Net Banking
+ORD-00102,11-02-2025,15-02-2025,CUST-006,Saanvi Gupta,Small Business,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,1710,4,0.05,261.84,Net Banking
+ORD-00103,26-12-2025,27-12-2025,CUST-006,Saanvi Gupta,Corporate,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,3240,2,0.1,599.39,Credit Card
+ORD-00104,15-01-2025,19-01-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4560,4,0.05,1092.61,Debit Card
+ORD-00105,31-05-2025,01-06-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,7200,4,0,1159.86,Cash on Delivery
+ORD-00106,28-10-2025,30-10-2025,CUST-004,Ananya Patel,Corporate,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,1710,1,0.05,89.33,UPI
+ORD-00107,18-09-2025,22-09-2025,CUST-012,Kiara Joshi,Corporate,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,408,4,0.15,71.56,Cash on Delivery
+ORD-00108,27-03-2025,28-03-2025,CUST-005,Vihaan Rao,Small Business,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,2210,4,0.15,62.76,Debit Card
+ORD-00109,11-01-2025,16-01-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,49.52,Credit Card
+ORD-00110,08-05-2025,13-05-2025,CUST-005,Vihaan Rao,Corporate,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,378.14,Credit Card
+ORD-00111,20-11-2025,26-11-2025,CUST-002,Diya Reddy,Corporate,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,2200,1,0,260.45,Net Banking
+ORD-00112,31-12-2025,04-01-2026,CUST-006,Saanvi Gupta,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,608,2,0.05,42.48,Debit Card
+ORD-00113,13-09-2025,18-09-2025,CUST-003,Ishaan Kumar,Consumer,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,5130,3,0.05,1157.12,Debit Card
+ORD-00114,14-05-2025,15-05-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,64.24,Debit Card
+ORD-00115,06-05-2025,09-05-2025,CUST-012,Kiara Joshi,Corporate,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,432,3,0.2,73.61,Debit Card
+ORD-00116,24-11-2025,27-11-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,4400,2,0,1019.98,Debit Card
+ORD-00117,04-08-2025,08-08-2025,CUST-012,Kiara Joshi,Consumer,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,480,4,0,47.17,Credit Card
+ORD-00118,16-11-2025,17-11-2025,CUST-003,Ishaan Kumar,Corporate,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,417.73,Net Banking
+ORD-00119,23-06-2025,29-06-2025,CUST-008,Myra Singh,Small Business,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,27900,5,0.1,5522.18,Cash on Delivery
+ORD-00120,09-03-2025,11-03-2025,CUST-004,Ananya Patel,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,173.36,Cash on Delivery
+ORD-00121,08-06-2025,09-06-2025,CUST-010,Aadhya Iyer,Consumer,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,2800,1,0.2,113.68,UPI
+ORD-00122,24-01-2025,30-01-2025,CUST-001,Aarav Sharma,Consumer,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,39150,3,0.1,3817.67,UPI
+ORD-00123,21-05-2025,26-05-2025,CUST-011,Reyansh Mehta,Small Business,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1080,1,0.1,82.52,Credit Card
+ORD-00124,02-06-2025,03-06-2025,CUST-006,Saanvi Gupta,Consumer,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,4800,1,0,1068.25,UPI
+ORD-00125,28-06-2025,29-06-2025,CUST-002,Diya Reddy,Corporate,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,6650,2,0.05,1320.8,Cash on Delivery
+ORD-00126,28-04-2025,02-05-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,4180,2,0.05,748.85,Credit Card
+ORD-00127,06-12-2025,09-12-2025,CUST-009,Arjun Das,Consumer,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,386.26,UPI
+ORD-00128,20-02-2025,21-02-2025,CUST-008,Myra Singh,Small Business,Maharashtra,Mumbai,West,P-001,Electronics,Accessories,Wireless Mouse,3250,5,0,284.91,UPI
+ORD-00129,15-08-2025,18-08-2025,CUST-002,Diya Reddy,Small Business,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,330.56,Cash on Delivery
+ORD-00130,08-11-2025,12-11-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,531.93,Cash on Delivery
+ORD-00131,02-12-2025,06-12-2025,CUST-004,Ananya Patel,Consumer,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,1377.66,Credit Card
+ORD-00132,27-04-2025,01-05-2025,CUST-009,Arjun Das,Corporate,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,1152,4,0.1,90.17,Debit Card
+ORD-00133,29-01-2025,04-02-2025,CUST-008,Myra Singh,Small Business,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,2200,1,0,118.38,UPI
+ORD-00134,16-09-2025,18-09-2025,CUST-008,Myra Singh,Consumer,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,480,4,0,109.44,Debit Card
+ORD-00135,22-02-2025,27-02-2025,CUST-003,Ishaan Kumar,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4800,4,0,727,Cash on Delivery
+ORD-00136,07-01-2025,11-01-2025,CUST-004,Ananya Patel,Corporate,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,2925,5,0.1,176.62,Cash on Delivery
+ORD-00137,15-07-2025,16-07-2025,CUST-002,Diya Reddy,Corporate,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,108.19,Debit Card
+ORD-00138,31-08-2025,06-09-2025,CUST-002,Diya Reddy,Consumer,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,11000,5,0,1860.57,Credit Card
+ORD-00139,03-04-2025,07-04-2025,CUST-011,Reyansh Mehta,Small Business,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,1620,4,0.1,185.06,Net Banking
+ORD-00140,26-07-2025,28-07-2025,CUST-007,Aditya Nair,Small Business,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,384,4,0.2,39.88,Debit Card
+ORD-00141,18-10-2025,21-10-2025,CUST-012,Kiara Joshi,Small Business,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,1852.5,3,0.05,113.58,Cash on Delivery
+ORD-00142,07-09-2025,10-09-2025,CUST-008,Myra Singh,Small Business,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,3840,1,0.2,213.84,UPI
+ORD-00143,30-11-2025,02-12-2025,CUST-012,Kiara Joshi,Corporate,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,855,2,0.05,161.77,Cash on Delivery
+ORD-00144,08-07-2025,09-07-2025,CUST-008,Myra Singh,Small Business,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,3310.71,Debit Card
+ORD-00145,26-11-2025,01-12-2025,CUST-006,Saanvi Gupta,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,5100,5,0.15,242.11,Credit Card
+ORD-00146,09-01-2025,11-01-2025,CUST-006,Saanvi Gupta,Small Business,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,570,5,0.05,106.23,Cash on Delivery
+ORD-00147,27-04-2025,30-04-2025,CUST-008,Myra Singh,Consumer,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,2018.79,Net Banking
+ORD-00148,20-06-2025,21-06-2025,CUST-007,Aditya Nair,Small Business,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,1710,1,0.05,207.46,UPI
+ORD-00149,07-09-2025,08-09-2025,CUST-004,Ananya Patel,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1920,2,0.2,131.94,UPI
+ORD-00150,18-11-2025,21-11-2025,CUST-006,Saanvi Gupta,Corporate,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,55.78,Debit Card
+ORD-00151,05-04-2025,06-04-2025,CUST-001,Aarav Sharma,Consumer,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,5890,1,0.05,1380.42,Net Banking
+ORD-00152,10-02-2025,12-02-2025,CUST-009,Arjun Das,Consumer,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,12400,2,0,2516.71,Cash on Delivery
+ORD-00153,26-12-2025,30-12-2025,CUST-010,Aadhya Iyer,Corporate,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1800,5,0.2,61.86,UPI
+ORD-00154,21-07-2025,24-07-2025,CUST-012,Kiara Joshi,Corporate,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,1870,1,0.15,282.09,Debit Card
+ORD-00155,03-04-2025,06-04-2025,CUST-007,Aditya Nair,Corporate,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1020,1,0.15,147.23,Net Banking
+ORD-00156,16-05-2025,22-05-2025,CUST-009,Arjun Das,Consumer,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,5610,3,0.15,1020.86,Credit Card
+ORD-00157,14-02-2025,16-02-2025,CUST-008,Myra Singh,Consumer,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,9000,5,0,926.17,Cash on Delivery
+ORD-00158,31-05-2025,01-06-2025,CUST-008,Myra Singh,Consumer,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,43500,3,0,8354.13,Cash on Delivery
+ORD-00159,04-05-2025,08-05-2025,CUST-007,Aditya Nair,Consumer,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,1350,3,0,133.6,UPI
+ORD-00160,21-11-2025,22-11-2025,CUST-001,Aarav Sharma,Corporate,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,862.63,Debit Card
+ORD-00161,08-06-2025,11-06-2025,CUST-005,Vihaan Rao,Consumer,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,3500,1,0,841.57,Debit Card
+ORD-00162,01-03-2025,04-03-2025,CUST-011,Reyansh Mehta,Small Business,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,5400,3,0,543.44,UPI
+ORD-00163,01-12-2025,02-12-2025,CUST-005,Vihaan Rao,Small Business,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,276.49,Debit Card
+ORD-00164,10-03-2025,16-03-2025,CUST-007,Aditya Nair,Corporate,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,14875,5,0.15,2615.37,Debit Card
+ORD-00165,03-12-2025,08-12-2025,CUST-011,Reyansh Mehta,Consumer,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,284.35,Net Banking
+ORD-00166,02-10-2025,06-10-2025,CUST-008,Myra Singh,Corporate,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,169.02,Debit Card
+ORD-00167,01-01-2025,05-01-2025,CUST-004,Ananya Patel,Corporate,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,900,5,0,56.17,Debit Card
+ORD-00168,25-02-2025,02-03-2025,CUST-010,Aadhya Iyer,Corporate,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4560,4,0.05,1034.53,Credit Card
+ORD-00169,18-06-2025,20-06-2025,CUST-005,Vihaan Rao,Corporate,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,55.97,Cash on Delivery
+ORD-00170,06-03-2025,07-03-2025,CUST-007,Aditya Nair,Small Business,West Bengal,Kolkata,East,P-005,Furniture,Chairs,Office Chair,16320,4,0.15,580.19,Debit Card
+ORD-00171,01-10-2025,03-10-2025,CUST-004,Ananya Patel,Consumer,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,2025,5,0.1,338.17,Credit Card
+ORD-00172,14-05-2025,19-05-2025,CUST-005,Vihaan Rao,Consumer,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,6840,4,0.05,1059.27,Net Banking
+ORD-00173,28-11-2025,30-11-2025,CUST-008,Myra Singh,Small Business,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,9450,3,0.1,977.81,Debit Card
+ORD-00174,15-02-2025,20-02-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,5580,1,0.1,926.86,Net Banking
+ORD-00175,30-04-2025,05-05-2025,CUST-004,Ananya Patel,Small Business,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,552.5,1,0.15,110.29,Credit Card
+ORD-00176,17-02-2025,23-02-2025,CUST-011,Reyansh Mehta,Consumer,Karnataka,Bengaluru,South,P-009,Office Supplies,Stationery,Pen Set,240,2,0,25.61,Net Banking
+ORD-00177,15-03-2025,21-03-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,1215,3,0.1,274.09,Net Banking
+ORD-00178,17-08-2025,18-08-2025,CUST-009,Arjun Das,Corporate,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,3520,2,0.2,351.77,Net Banking
+ORD-00179,27-05-2025,01-06-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,2925,5,0.1,362.08,Cash on Delivery
+ORD-00180,28-04-2025,04-05-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,1282.5,3,0.05,216.67,Credit Card
+ORD-00181,30-11-2025,06-12-2025,CUST-010,Aadhya Iyer,Consumer,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,61625,5,0.15,13751.06,Net Banking
+ORD-00182,06-10-2025,07-10-2025,CUST-012,Kiara Joshi,Corporate,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,912,3,0.05,82.58,Net Banking
+ORD-00183,05-04-2025,08-04-2025,CUST-008,Myra Singh,Corporate,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,6270,3,0.05,540.92,Cash on Delivery
+ORD-00184,03-03-2025,06-03-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,94.28,Cash on Delivery
+ORD-00185,10-10-2025,14-10-2025,CUST-003,Ishaan Kumar,Consumer,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1140,1,0.05,276.13,UPI
+ORD-00186,04-06-2025,07-06-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3840,4,0.2,830.07,UPI
+ORD-00187,16-10-2025,18-10-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,2040,2,0.15,326.79,UPI
+ORD-00188,06-03-2025,07-03-2025,CUST-009,Arjun Das,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,864,3,0.1,116.77,Net Banking
+ORD-00189,29-12-2025,30-12-2025,CUST-010,Aadhya Iyer,Small Business,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,810,5,0.1,43.77,Net Banking
+ORD-00190,27-04-2025,29-04-2025,CUST-002,Diya Reddy,Corporate,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,5130,3,0.05,270.78,Net Banking
+ORD-00191,15-10-2025,20-10-2025,CUST-010,Aadhya Iyer,Corporate,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,20400,5,0.15,2261,Credit Card
+ORD-00192,20-10-2025,22-10-2025,CUST-003,Ishaan Kumar,Corporate,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,17.22,Cash on Delivery
+ORD-00193,26-02-2025,28-02-2025,CUST-011,Reyansh Mehta,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,218.02,UPI
+ORD-00194,10-10-2025,11-10-2025,CUST-002,Diya Reddy,Corporate,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,5580,1,0.1,1113.91,UPI
+ORD-00195,11-11-2025,13-11-2025,CUST-001,Aarav Sharma,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,5400,5,0.1,1073.74,UPI
+ORD-00196,27-09-2025,01-10-2025,CUST-006,Saanvi Gupta,Corporate,West Bengal,Kolkata,East,P-005,Furniture,Chairs,Office Chair,8160,2,0.15,1047.22,Net Banking
+ORD-00197,15-05-2025,18-05-2025,CUST-009,Arjun Das,Small Business,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,12400,2,0,2483.7,UPI
+ORD-00198,06-03-2025,07-03-2025,CUST-010,Aadhya Iyer,Small Business,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1020,1,0.15,109.35,Cash on Delivery
+ORD-00199,27-08-2025,29-08-2025,CUST-011,Reyansh Mehta,Small Business,Rajasthan,Jaipur,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3420,3,0.05,743.91,Cash on Delivery
+ORD-00200,12-03-2025,16-03-2025,CUST-012,Kiara Joshi,Consumer,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,75.18,Net Banking
+ORD-00201,21-07-2025,24-07-2025,CUST-001,Aarav Sharma,Corporate,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,15750,5,0.1,634.97,UPI
+ORD-00202,27-06-2025,01-07-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,342,2,0.05,66.38,Cash on Delivery
+ORD-00203,21-05-2025,26-05-2025,CUST-005,Vihaan Rao,Corporate,Karnataka,Bengaluru,South,P-007,Furniture,Storage,Bookshelf,6300,2,0.1,617.08,Debit Card
+ORD-00204,25-01-2025,28-01-2025,CUST-008,Unknown,Small Business,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,120,1,0,27.47,Net Banking
+ORD-00205,21-11-2025,22-11-2025,CUST-010,Aadhya Iyer,Corporate,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,41325,3,0.05,9488.57,UPI
+ORD-00206,02-08-2025,05-08-2025,CUST-005,Vihaan Rao,Small Business,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,13050,1,0.1,1015.53,UPI
+ORD-00207,04-06-2025,08-06-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,14500,1,0,3219.82,Credit Card
+ORD-00208,21-01-2025,25-01-2025,CUST-005,Vihaan Rao,Corporate,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,9600,2,0,1652.13,Credit Card
+ORD-00209,06-12-2025,11-12-2025,CUST-010,Aadhya Iyer,Corporate,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,32.88,Net Banking
+ORD-00210,08-11-2025,14-11-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4080,4,0.15,541.47,Cash on Delivery
+ORD-00211,27-05-2025,28-05-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,1040,2,0.2,140.79,Cash on Delivery
+ORD-00212,24-12-2025,26-12-2025,CUST-012,Kiara Joshi,Small Business,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,41325,3,0.05,9780.67,Credit Card
+ORD-00213,02-08-2025,05-08-2025,CUST-010,Aadhya Iyer,Small Business,Uttar Pradesh,Lucknow,North,P-005,Furniture,Chairs,Office Chair,4800,1,0,425.48,UPI
+ORD-00214,04-08-2025,08-08-2025,CUST-010,Aadhya Iyer,Small Business,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,855,2,0.05,110.13,Net Banking
+ORD-00215,07-12-2025,12-12-2025,CUST-005,Vihaan Rao,Small Business,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,504.75,Debit Card
+ORD-00216,29-08-2025,01-09-2025,CUST-005,Vihaan Rao,Consumer,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,18600,3,0,2216.12,Credit Card
+ORD-00217,02-03-2025,06-03-2025,CUST-007,Aditya Nair,Small Business,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,4560,4,0.05,389.46,Debit Card
+ORD-00218,04-04-2025,08-04-2025,CUST-010,Aadhya Iyer,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,1280,5,0.2,178.53,Net Banking
+ORD-00219,12-12-2025,18-12-2025,CUST-012,Kiara Joshi,Small Business,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,1040,2,0.2,141.23,UPI
+ORD-00220,06-09-2025,12-09-2025,CUST-008,Myra Singh,Consumer,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,387.45,Cash on Delivery
+ORD-00221,20-06-2025,23-06-2025,CUST-003,Ishaan Kumar,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,5270,1,0.15,493.5,Cash on Delivery
+ORD-00222,26-07-2025,27-07-2025,CUST-012,Kiara Joshi,Consumer,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,9600,2,0,1967.82,Debit Card
+ORD-00223,19-12-2025,20-12-2025,CUST-003,Ishaan Kumar,Small Business,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,14875,5,0.15,967.2,Debit Card
+ORD-00224,17-05-2025,18-05-2025,CUST-012,Kiara Joshi,Consumer,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,382.5,1,0.15,47.37,Debit Card
+ORD-00225,10-08-2025,16-08-2025,CUST-008,Myra Singh,Consumer,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,5130,3,0.05,646.5,UPI
+ORD-00226,02-11-2025,03-11-2025,CUST-011,Reyansh Mehta,Consumer,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,143.91,UPI
+ORD-00227,19-06-2025,22-06-2025,CUST-012,Kiara Joshi,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,14000,4,0,2571.33,Credit Card
+ORD-00228,15-01-2025,19-01-2025,CUST-010,Aadhya Iyer,Corporate,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,486,3,0.1,37.84,UPI
+ORD-00229,06-05-2025,08-05-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,11600,1,0.2,1171.59,Cash on Delivery
+ORD-00230,30-01-2025,03-02-2025,CUST-005,Vihaan Rao,Corporate,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,6120,4,0.15,944.6,Debit Card
+ORD-00231,14-01-2025,16-01-2025,CUST-002,Diya Reddy,Corporate,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,14880,3,0.2,3150.71,UPI
+ORD-00232,21-04-2025,25-04-2025,CUST-003,Ishaan Kumar,Small Business,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,600,5,0,142.3,Cash on Delivery
+ORD-00233,22-01-2025,23-01-2025,CUST-011,Reyansh Mehta,Consumer,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,941.88,Cash on Delivery
+ORD-00234,25-05-2025,30-05-2025,CUST-011,Reyansh Mehta,Consumer,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,10500,3,0,2559.38,Credit Card
+ORD-00235,15-04-2025,17-04-2025,CUST-010,Aadhya Iyer,Consumer,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,72500,5,0,16200.89,Net Banking
+ORD-00236,23-12-2025,27-12-2025,CUST-007,Aditya Nair,Small Business,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,1280,5,0.2,58.1,Net Banking
+ORD-00237,18-07-2025,24-07-2025,CUST-004,Ananya Patel,Small Business,Maharashtra,Mumbai,West,P-007,Furniture,Storage,Bookshelf,14000,5,0.2,2253.55,Debit Card
+ORD-00238,22-05-2025,24-05-2025,CUST-006,Saanvi Gupta,Small Business,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,11780,2,0.05,712.11,UPI
+ORD-00239,12-06-2025,14-06-2025,CUST-007,Aditya Nair,Consumer,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,1440,5,0.1,60.53,UPI
+ORD-00240,23-12-2025,28-12-2025,CUST-011,Reyansh Mehta,Small Business,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,26100,2,0.1,5800.34,Cash on Delivery
+ORD-00241,18-01-2025,21-01-2025,CUST-001,Aarav Sharma,Consumer,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,14500,1,0,1290.86,Debit Card
+ORD-00242,16-07-2025,20-07-2025,CUST-005,Vihaan Rao,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,378.21,Net Banking
+ORD-00243,13-12-2025,14-12-2025,CUST-008,Myra Singh,Corporate,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,900,2,0,85.67,Debit Card
+ORD-00244,19-05-2025,21-05-2025,CUST-008,Myra Singh,Corporate,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,463.72,Credit Card
+ORD-00245,03-09-2025,04-09-2025,CUST-003,Ishaan Kumar,Small Business,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,540,3,0,104.97,UPI
+ORD-00246,10-03-2025,15-03-2025,CUST-009,Arjun Das,Consumer,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,1710,1,0.05,250.36,Debit Card
+ORD-00247,30-12-2025,31-12-2025,CUST-012,Kiara Joshi,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,17670,3,0.05,2241.5,UPI
+ORD-00248,25-03-2025,30-03-2025,CUST-009,Arjun Das,Consumer,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,177.32,Debit Card
+ORD-00249,23-06-2025,28-06-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,382.5,1,0.15,60.1,Net Banking
+ORD-00250,21-08-2025,23-08-2025,CUST-011,Reyansh Mehta,Corporate,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,27900,5,0.1,2916.52,Net Banking
+ORD-00251,17-12-2025,22-12-2025,CUST-010,Aadhya Iyer,Corporate,Rajasthan,Jaipur,North,P-009,Office Supplies,Stationery,Pen Set,228,2,0.05,46.72,Debit Card
+ORD-00252,17-06-2025,21-06-2025,CUST-001,Aarav Sharma,Corporate,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,13.23,UPI
+ORD-00253,30-09-2025,02-10-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,900,5,0,64.93,Cash on Delivery
+ORD-00254,14-03-2025,17-03-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,456.98,Net Banking
+ORD-00255,05-03-2025,10-03-2025,CUST-003,Ishaan Kumar,Corporate,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,228,2,0.05,16.41,Credit Card
+ORD-00256,16-02-2025,21-02-2025,CUST-003,Ishaan Kumar,Corporate,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,290.98,Debit Card
+ORD-00257,01-10-2025,02-10-2025,CUST-003,Ishaan Kumar,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,1520,5,0.05,314.05,Credit Card
+ORD-00258,06-03-2025,08-03-2025,CUST-005,Vihaan Rao,Small Business,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,13680,3,0.05,1240.58,Net Banking
+ORD-00259,10-04-2025,13-04-2025,CUST-003,Ishaan Kumar,Small Business,Karnataka,Bengaluru,South,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,215.46,Credit Card
+ORD-00260,06-10-2025,07-10-2025,CUST-011,Reyansh Mehta,Consumer,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,68875,5,0.05,11784.49,Cash on Delivery
+ORD-00261,12-08-2025,15-08-2025,CUST-008,Myra Singh,Corporate,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,7200,5,0.2,1283.69,Debit Card
+ORD-00262,06-01-2025,10-01-2025,CUST-010,Aadhya Iyer,Corporate,Uttar Pradesh,Lucknow,North,P-001,Electronics,Accessories,Wireless Mouse,1852.5,3,0.05,229.66,Debit Card
+ORD-00263,02-11-2025,08-11-2025,CUST-010,Aadhya Iyer,Consumer,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,3500,1,0,730.1,Cash on Delivery
+ORD-00264,15-11-2025,16-11-2025,CUST-010,Aadhya Iyer,Small Business,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,9000,5,0,1172.99,Credit Card
+ORD-00265,09-12-2025,12-12-2025,CUST-010,Aadhya Iyer,Consumer,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,324,2,0.1,30.54,UPI
+ORD-00266,22-01-2025,26-01-2025,CUST-003,Ishaan Kumar,Consumer,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,68875,5,0.05,14417.2,Net Banking
+ORD-00267,06-03-2025,08-03-2025,CUST-009,Arjun Das,Small Business,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,72500,5,0,16867.64,UPI
+ORD-00268,25-10-2025,28-10-2025,CUST-004,Ananya Patel,Corporate,Rajasthan,Jaipur,North,P-009,Office Supplies,Stationery,Pen Set,240,2,0,58.3,Credit Card
+ORD-00269,07-06-2025,12-06-2025,CUST-001,Aarav Sharma,Corporate,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,10540,2,0.15,1916.91,Credit Card
+ORD-00270,19-03-2025,24-03-2025,CUST-009,Arjun Das,Small Business,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,94.7,UPI
+ORD-00271,09-07-2025,14-07-2025,CUST-003,Ishaan Kumar,Corporate,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,72500,5,0,9355.9,Net Banking
+ORD-00272,10-03-2025,12-03-2025,CUST-002,Diya Reddy,Small Business,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,4560,1,0.05,631.03,Cash on Delivery
+ORD-00273,09-09-2025,10-09-2025,CUST-007,Aditya Nair,Consumer,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,855,5,0.05,105.31,Cash on Delivery
+ORD-00274,24-09-2025,25-09-2025,CUST-001,Aarav Sharma,Consumer,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,58000,4,0,8331.48,Credit Card
+ORD-00275,19-06-2025,21-06-2025,CUST-003,Ishaan Kumar,Corporate,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,24650,2,0.15,5152.37,Cash on Delivery
+ORD-00276,11-04-2025,12-04-2025,CUST-008,Myra Singh,Corporate,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,4400,2,0,1050.54,Debit Card
+ORD-00277,06-11-2025,10-11-2025,CUST-012,Kiara Joshi,Small Business,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,29000,2,0,2389.26,Net Banking
+ORD-00278,18-03-2025,21-03-2025,CUST-006,Saanvi Gupta,Consumer,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,1360,5,0.15,268.16,Credit Card
+ORD-00279,13-11-2025,17-11-2025,CUST-007,Aditya Nair,Corporate,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,218.78,UPI
+ORD-00280,09-12-2025,10-12-2025,CUST-002,Diya Reddy,Consumer,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,1216,4,0.05,264.89,Debit Card
+ORD-00281,27-10-2025,28-10-2025,CUST-012,Kiara Joshi,Small Business,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,480,4,0,35.31,Credit Card
+ORD-00282,04-07-2025,08-07-2025,CUST-004,Ananya Patel,Small Business,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,9975,3,0.05,1993.79,Cash on Delivery
+ORD-00283,26-09-2025,28-09-2025,CUST-010,Aadhya Iyer,Corporate,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,52200,4,0.1,3795.26,Net Banking
+ORD-00284,21-09-2025,26-09-2025,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,7200,5,0.2,650.95,Net Banking
+ORD-00285,27-12-2025,29-12-2025,CUST-008,Myra Singh,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,5890,1,0.05,1281.71,Credit Card
+ORD-00286,20-05-2025,24-05-2025,CUST-007,Aditya Nair,Consumer,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,1360,5,0.15,119.36,Net Banking
+ORD-00287,10-08-2025,12-08-2025,CUST-003,Ishaan Kumar,Corporate,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,16320,4,0.15,528.61,Credit Card
+ORD-00288,25-07-2025,29-07-2025,CUST-012,Kiara Joshi,Small Business,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,360,3,0,43.08,Cash on Delivery
+ORD-00289,25-05-2025,28-05-2025,CUST-010,Aadhya Iyer,Corporate,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,3250,5,0,649.81,Credit Card
+ORD-00290,30-09-2025,05-10-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,351.58,Net Banking
+ORD-00291,26-03-2025,29-03-2025,CUST-010,Aadhya Iyer,Consumer,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,11600,1,0.2,1879.24,Net Banking
+ORD-00292,14-07-2025,15-07-2025,CUST-005,Vihaan Rao,Consumer,Rajasthan,Jaipur,North,P-009,Office Supplies,Stationery,Pen Set,342,3,0.05,58.34,Credit Card
+ORD-00293,24-10-2025,25-10-2025,CUST-001,Aarav Sharma,Consumer,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,51.2,Cash on Delivery
+ORD-00294,03-12-2025,08-12-2025,CUST-003,Ishaan Kumar,Consumer,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,900,2,0,83.12,UPI
+ORD-00295,27-01-2025,28-01-2025,CUST-003,Ishaan Kumar,Corporate,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,459.05,Cash on Delivery
+ORD-00296,10-10-2025,11-10-2025,CUST-009,Arjun Das,Corporate,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,11900,4,0.15,1846.8,Debit Card
+ORD-00297,13-06-2025,18-06-2025,CUST-012,Kiara Joshi,Corporate,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,228,2,0.05,17.43,Net Banking
+ORD-00298,26-02-2025,03-03-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,3740,2,0.15,349.84,Net Banking
+ORD-00299,29-01-2025,04-02-2025,CUST-008,Myra Singh,Corporate,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,167.98,Net Banking
+ORD-00300,18-04-2025,24-04-2025,CUST-008,Myra Singh,Consumer,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1350,3,0,217.16,Net Banking
+ORD-00301,16-08-2025,22-08-2025,CUST-006,Saanvi Gupta,Corporate,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,162,1,0.1,27.53,Net Banking
+ORD-00302,13-06-2025,14-06-2025,CUST-008,Myra Singh,Consumer,Uttar Pradesh,Lucknow,North,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,184.22,Debit Card
+ORD-00303,28-03-2025,03-04-2025,CUST-010,Aadhya Iyer,Small Business,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,540,5,0.1,101.03,Debit Card
+ORD-00304,15-08-2025,20-08-2025,CUST-007,Aditya Nair,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,29450,5,0.05,4365.42,Net Banking
+ORD-00305,27-01-2025,30-01-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-009,Office Supplies,Stationery,Pen Set,342,3,0.05,77.58,Debit Card
+ORD-00306,18-12-2025,22-12-2025,CUST-007,Aditya Nair,Consumer,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,18600,3,0,1736.93,UPI
+ORD-00307,07-06-2025,10-06-2025,CUST-008,Myra Singh,Consumer,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,96.95,Debit Card
+ORD-00308,10-12-2025,16-12-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1080,1,0.1,108.27,Net Banking
+ORD-00309,05-10-2025,06-10-2025,CUST-004,Ananya Patel,Consumer,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,7680,2,0.2,921.92,Net Banking
+ORD-00310,31-12-2025,05-01-2026,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,900,2,0,90.08,Credit Card
+ORD-00311,29-12-2025,30-12-2025,CUST-008,Myra Singh,Small Business,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,15750,5,0.1,2564.19,Cash on Delivery
+ORD-00312,16-03-2025,19-03-2025,CUST-005,Vihaan Rao,Small Business,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,4590,3,0.15,404.56,Debit Card
+ORD-00313,26-12-2025,01-01-2026,CUST-003,Ishaan Kumar,Consumer,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,7650,5,0.15,622.14,Credit Card
+ORD-00314,24-07-2025,26-07-2025,CUST-008,Myra Singh,Small Business,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,9450,3,0.1,1102.48,Net Banking
+ORD-00315,01-05-2025,05-05-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,4800,1,0,1056.5,Debit Card
+ORD-00316,05-10-2025,11-10-2025,CUST-001,Aarav Sharma,Consumer,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,43500,3,0,4927.34,UPI
+ORD-00317,11-04-2025,16-04-2025,CUST-004,Ananya Patel,Small Business,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,29.94,UPI
+ORD-00318,26-02-2025,02-03-2025,CUST-001,Aarav Sharma,Corporate,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1710,4,0.05,224.13,UPI
+ORD-00319,22-11-2025,23-11-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,320,1,0,73.85,Debit Card
+ORD-00320,16-03-2025,21-03-2025,CUST-009,Arjun Das,Small Business,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4320,4,0.1,669.1,Cash on Delivery
+ORD-00321,20-04-2025,26-04-2025,CUST-011,Reyansh Mehta,Small Business,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,17670,3,0.05,1544.06,UPI
+ORD-00322,17-09-2025,20-09-2025,CUST-002,Diya Reddy,Consumer,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,4560,1,0.05,781.14,Net Banking
+ORD-00323,23-10-2025,25-10-2025,CUST-008,Myra Singh,Corporate,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,185.61,Net Banking
+ORD-00324,16-01-2025,22-01-2025,CUST-009,Arjun Das,Consumer,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,27550,2,0.05,3451.63,UPI
+ORD-00325,04-12-2025,07-12-2025,CUST-002,Diya Reddy,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,512,2,0.2,12.07,Cash on Delivery
+ORD-00326,05-01-2025,11-01-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,5760,4,0.2,1158.8,Cash on Delivery
+ORD-00327,29-01-2025,30-01-2025,CUST-003,Ishaan Kumar,Corporate,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,15750,5,0.1,2487.67,Debit Card
+ORD-00328,26-02-2025,02-03-2025,CUST-008,Myra Singh,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,14000,4,0,2743.39,Cash on Delivery
+ORD-00329,06-07-2025,10-07-2025,CUST-007,Aditya Nair,Consumer,Uttar Pradesh,Lucknow,North,P-006,Furniture,Tables,Study Table,9920,2,0.2,1652.92,Credit Card
+ORD-00330,22-03-2025,27-03-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,34800,3,0.2,5805.66,Credit Card
+ORD-00331,19-05-2025,21-05-2025,CUST-012,Kiara Joshi,Corporate,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,390.9,Cash on Delivery
+ORD-00332,10-09-2025,14-09-2025,CUST-002,Diya Reddy,Small Business,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,11000,5,0,744.49,Net Banking
+ORD-00333,27-01-2025,30-01-2025,CUST-011,Reyansh Mehta,Corporate,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,12240,3,0.15,1034.58,Credit Card
+ORD-00334,09-07-2025,11-07-2025,CUST-001,Aarav Sharma,Consumer,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,2137.5,5,0.05,498.24,Net Banking
+ORD-00335,20-11-2025,25-11-2025,CUST-003,Ishaan Kumar,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,289.94,Net Banking
+ORD-00336,15-04-2025,18-04-2025,CUST-002,Diya Reddy,Corporate,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,617.5,1,0.05,77.42,Debit Card
+ORD-00337,12-01-2025,17-01-2025,CUST-004,Ananya Patel,Small Business,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,8360,4,0.05,1444.33,UPI
+ORD-00338,01-04-2025,04-04-2025,CUST-005,Vihaan Rao,Consumer,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,1852.5,3,0.05,378.95,Credit Card
+ORD-00339,05-08-2025,06-08-2025,CUST-011,Reyansh Mehta,Small Business,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,3150,1,0.1,327.49,Debit Card
+ORD-00340,13-10-2025,19-10-2025,CUST-009,Arjun Das,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,1021.65,Net Banking
+ORD-00341,15-10-2025,19-10-2025,CUST-011,Reyansh Mehta,Small Business,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,7040,4,0.2,1522.05,UPI
+ORD-00342,19-07-2025,23-07-2025,CUST-005,Vihaan Rao,Consumer,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,6200,1,0,1534.68,UPI
+ORD-00343,04-11-2025,08-11-2025,CUST-001,Aarav Sharma,Consumer,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,11780,2,0.05,2804.93,Debit Card
+ORD-00344,19-01-2025,24-01-2025,CUST-001,Aarav Sharma,Consumer,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,904.88,UPI
+ORD-00345,06-12-2025,11-12-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,14880,3,0.2,1067.89,Debit Card
+ORD-00346,13-06-2025,14-06-2025,CUST-009,Arjun Das,Consumer,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,765,2,0.15,80.69,Debit Card
+ORD-00347,10-03-2025,15-03-2025,CUST-011,Reyansh Mehta,Corporate,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,462.12,Credit Card
+ORD-00348,08-03-2025,12-03-2025,CUST-009,Arjun Das,Corporate,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,480,4,0,58.1,Credit Card
+ORD-00349,20-06-2025,24-06-2025,CUST-004,Ananya Patel,Consumer,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,204,2,0.15,28.95,Credit Card
+ORD-00350,06-05-2025,11-05-2025,CUST-001,Aarav Sharma,Small Business,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,427.5,1,0.05,28.77,Credit Card
+ORD-00351,17-02-2025,19-02-2025,CUST-009,Arjun Das,Consumer,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,480,5,0.2,67.83,Net Banking
+ORD-00352,29-12-2025,01-01-2026,CUST-005,Vihaan Rao,Small Business,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,240,2,0,36.92,Debit Card
+ORD-00353,12-08-2025,15-08-2025,CUST-010,Aadhya Iyer,Consumer,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,11600,1,0.2,845.81,UPI
+ORD-00354,29-03-2025,01-04-2025,CUST-012,Kiara Joshi,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,254.09,UPI
+ORD-00355,21-05-2025,27-05-2025,CUST-011,Reyansh Mehta,Corporate,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,9600,2,0,652.28,UPI
+ORD-00356,04-10-2025,08-10-2025,CUST-003,Ishaan Kumar,Small Business,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,58000,5,0.2,7008.94,Debit Card
+ORD-00357,10-10-2025,11-10-2025,CUST-012,Kiara Joshi,Consumer,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,1545.37,Debit Card
+ORD-00358,22-10-2025,27-10-2025,CUST-002,Diya Reddy,Small Business,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,512,2,0.2,19.9,Cash on Delivery
+ORD-00359,04-02-2025,06-02-2025,CUST-006,Saanvi Gupta,Small Business,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,261.17,Net Banking
+ORD-00360,09-11-2025,12-11-2025,CUST-010,Aadhya Iyer,Small Business,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,23.91,UPI
+ORD-00361,07-04-2025,13-04-2025,CUST-008,Myra Singh,Consumer,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,11780,2,0.05,2572.54,Credit Card
+ORD-00362,05-06-2025,10-06-2025,CUST-011,Reyansh Mehta,Corporate,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,96.02,Credit Card
+ORD-00363,25-02-2025,02-03-2025,CUST-005,Vihaan Rao,Corporate,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,6300,2,0.1,741.39,Cash on Delivery
+ORD-00364,20-12-2025,21-12-2025,CUST-012,Kiara Joshi,Consumer,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,7040,4,0.2,1320.9,UPI
+ORD-00365,04-03-2025,06-03-2025,CUST-012,Kiara Joshi,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,15750,5,0.1,1381.12,Cash on Delivery
+ORD-00366,25-07-2025,28-07-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,4800,4,0,813.94,Cash on Delivery
+ORD-00367,06-07-2025,08-07-2025,CUST-001,Aarav Sharma,Corporate,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,68.72,Cash on Delivery
+ORD-00368,09-03-2025,11-03-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,144.68,Debit Card
+ORD-00369,08-02-2025,13-02-2025,CUST-006,Saanvi Gupta,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,5700,5,0.05,1236.94,Debit Card
+ORD-00370,02-02-2025,08-02-2025,CUST-010,Aadhya Iyer,Corporate,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,1440,1,0.2,301.68,Credit Card
+ORD-00371,15-06-2025,20-06-2025,CUST-004,Ananya Patel,Small Business,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,14400,3,0,3307.32,Credit Card
+ORD-00372,25-01-2025,29-01-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,108,1,0.1,11.1,Net Banking
+ORD-00373,13-12-2025,19-12-2025,CUST-006,Saanvi Gupta,Small Business,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4080,4,0.15,223.56,Credit Card
+ORD-00374,16-07-2025,19-07-2025,CUST-012,Kiara Joshi,Corporate,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,9600,2,0,1188.25,Credit Card
+ORD-00375,13-03-2025,18-03-2025,CUST-008,Myra Singh,Consumer,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,8640,2,0.1,973.13,Credit Card
+ORD-00376,09-10-2025,10-10-2025,CUST-009,Arjun Das,Consumer,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,6300,2,0.1,1437.92,Debit Card
+ORD-00377,17-10-2025,20-10-2025,CUST-002,Diya Reddy,Corporate,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,427.5,1,0.05,77.87,Cash on Delivery
+ORD-00378,03-02-2025,06-02-2025,CUST-010,Aadhya Iyer,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,18600,3,0,3725.65,Debit Card
+ORD-00379,14-11-2025,18-11-2025,CUST-001,Aarav Sharma,Corporate,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,80.31,Cash on Delivery
+ORD-00380,14-01-2025,15-01-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,1350,3,0,299.79,Net Banking
+ORD-00381,10-03-2025,16-03-2025,CUST-006,Saanvi Gupta,Small Business,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,11160,2,0.1,846.73,UPI
+ORD-00382,06-10-2025,07-10-2025,CUST-006,Saanvi Gupta,Consumer,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,109.99,Net Banking
+ORD-00383,23-04-2025,27-04-2025,CUST-008,Myra Singh,Corporate,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,360,2,0,70.45,UPI
+ORD-00384,24-09-2025,30-09-2025,CUST-011,Reyansh Mehta,Consumer,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,2762.5,5,0.15,336.55,Debit Card
+ORD-00385,29-04-2025,04-05-2025,CUST-011,Reyansh Mehta,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,17670,3,0.05,2864.9,Cash on Delivery
+ORD-00386,29-01-2025,01-02-2025,CUST-008,Myra Singh,Consumer,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,433.53,Credit Card
+ORD-00387,06-10-2025,11-10-2025,CUST-004,Ananya Patel,Small Business,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,34800,3,0.2,922.84,UPI
+ORD-00388,30-01-2025,01-02-2025,CUST-001,Aarav Sharma,Consumer,Uttar Pradesh,Lucknow,North,P-005,Furniture,Chairs,Office Chair,7680,2,0.2,474.56,UPI
+ORD-00389,01-07-2025,06-07-2025,CUST-002,Diya Reddy,Consumer,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,9975,3,0.05,2073.33,UPI
+ORD-00390,09-09-2025,11-09-2025,CUST-009,Arjun Das,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,29450,5,0.05,4595.65,UPI
+ORD-00391,26-01-2025,30-01-2025,CUST-004,Ananya Patel,Consumer,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,58000,4,0,11295.45,UPI
+ORD-00392,01-11-2025,02-11-2025,CUST-012,Kiara Joshi,Corporate,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,27.57,Cash on Delivery
+ORD-00393,20-07-2025,25-07-2025,CUST-009,Arjun Das,Consumer,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,36975,3,0.15,4632.22,Debit Card
+ORD-00394,24-02-2025,28-02-2025,CUST-011,Reyansh Mehta,Consumer,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,9000,5,0,1309.77,Cash on Delivery
+ORD-00395,08-09-2025,13-09-2025,CUST-002,Diya Reddy,Corporate,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,342,2,0.05,39.61,Debit Card
+ORD-00396,30-04-2025,05-05-2025,CUST-004,Ananya Patel,Consumer,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,12400,2,0,1525.32,UPI
+ORD-00397,08-08-2025,12-08-2025,CUST-010,Aadhya Iyer,Consumer,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,82.84,Credit Card
+ORD-00398,04-01-2025,05-01-2025,CUST-006,Saanvi Gupta,Consumer,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,1020,1,0.15,229.44,UPI
+ORD-00399,27-01-2025,02-02-2025,CUST-005,Vihaan Rao,Corporate,Karnataka,Bengaluru,South,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,30.4,UPI
+ORD-00400,28-12-2025,03-01-2026,CUST-004,Ananya Patel,Corporate,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,360,2,0,26.92,Debit Card
+ORD-00401,17-10-2025,22-10-2025,CUST-008,Myra Singh,Consumer,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,115.46,Credit Card
+ORD-00402,19-04-2025,25-04-2025,CUST-007,Aditya Nair,Small Business,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,5600,2,0.2,875.72,Cash on Delivery
+ORD-00403,16-07-2025,22-07-2025,CUST-006,Saanvi Gupta,Small Business,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,18600,3,0,1810.53,Debit Card
+ORD-00404,06-12-2025,11-12-2025,CUST-002,Diya Reddy,Small Business,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,131.99,UPI
+ORD-00405,22-09-2025,23-09-2025,CUST-002,Diya Reddy,Consumer,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,65.34,Net Banking
+ORD-00406,20-09-2025,26-09-2025,CUST-001,Aarav Sharma,Consumer,Kerala,Kochi,South,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,181.88,Cash on Delivery
+ORD-00407,31-08-2025,03-09-2025,CUST-001,Aarav Sharma,Corporate,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,459,3,0.15,104.21,UPI
+ORD-00408,16-07-2025,19-07-2025,CUST-001,Aarav Sharma,Corporate,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,39150,3,0.1,1754.5,Debit Card
+ORD-00409,02-08-2025,05-08-2025,CUST-011,Reyansh Mehta,Consumer,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,12600,4,0.1,2057.7,Net Banking
+ORD-00410,16-07-2025,17-07-2025,CUST-010,Aadhya Iyer,Small Business,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,75.33,Debit Card
+ORD-00411,05-09-2025,07-09-2025,CUST-012,Kiara Joshi,Consumer,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,32.14,Net Banking
+ORD-00412,05-08-2025,11-08-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,133.68,Cash on Delivery
+ORD-00413,09-07-2025,11-07-2025,CUST-001,Aarav Sharma,Corporate,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,240,2,0,18.86,UPI
+ORD-00414,11-12-2025,14-12-2025,CUST-002,Diya Reddy,Consumer,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,14400,3,0,1024.56,Credit Card
+ORD-00415,20-05-2025,26-05-2025,CUST-001,Aarav Sharma,Small Business,Kerala,Kochi,South,P-010,Office Supplies,Paper,A4 Paper Ream,1088,4,0.15,54.03,Net Banking
+ORD-00416,27-05-2025,29-05-2025,CUST-011,Reyansh Mehta,Corporate,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,1440,1,0.2,283.3,Debit Card
+ORD-00417,19-03-2025,24-03-2025,CUST-012,Kiara Joshi,Corporate,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,16625,5,0.05,819.21,Net Banking
+ORD-00418,30-10-2025,04-11-2025,CUST-010,Aadhya Iyer,Corporate,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,857.05,Cash on Delivery
+ORD-00419,23-08-2025,29-08-2025,CUST-001,Aarav Sharma,Consumer,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,9975,3,0.05,662.24,UPI
+ORD-00420,02-11-2025,05-11-2025,CUST-009,Arjun Das,Small Business,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,14500,1,0,2315.98,Credit Card
+ORD-00421,25-07-2025,30-07-2025,CUST-005,Vihaan Rao,Corporate,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,469.67,UPI
+ORD-00422,26-11-2025,02-12-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,2025,5,0.1,322.03,Net Banking
+ORD-00423,07-01-2025,08-01-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,540,5,0.1,103.3,Credit Card
+ORD-00424,06-07-2025,08-07-2025,CUST-004,Ananya Patel,Small Business,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,1852.5,3,0.05,204.6,Credit Card
+ORD-00425,17-05-2025,18-05-2025,CUST-002,Diya Reddy,Small Business,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,17500,5,0,1993.83,Credit Card
+ORD-00426,02-07-2025,03-07-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,11200,4,0.2,862.9,Net Banking
+ORD-00427,06-04-2025,08-04-2025,CUST-012,Kiara Joshi,Corporate,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,338.39,Net Banking
+ORD-00428,08-07-2025,13-07-2025,CUST-002,Diya Reddy,Small Business,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,456,4,0.05,23.14,UPI
+ORD-00429,30-12-2025,02-01-2026,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,162,1,0.1,30,Cash on Delivery
+ORD-00430,15-08-2025,17-08-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-007,Furniture,Storage,Bookshelf,11900,4,0.15,618.3,Cash on Delivery
+ORD-00431,02-11-2025,05-11-2025,CUST-005,Vihaan Rao,Corporate,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,33.01,Debit Card
+ORD-00432,02-03-2025,04-03-2025,CUST-011,Reyansh Mehta,Corporate,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,13680,3,0.05,2681.72,Cash on Delivery
+ORD-00433,15-02-2025,20-02-2025,CUST-010,Aadhya Iyer,Corporate,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,288,2,0.2,10.87,Debit Card
+ORD-00434,13-12-2025,16-12-2025,CUST-012,Kiara Joshi,Small Business,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,4860,3,0.1,614.06,Net Banking
+ORD-00435,22-02-2025,25-02-2025,CUST-006,Saanvi Gupta,Consumer,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,476.35,Credit Card
+ORD-00436,27-10-2025,31-10-2025,CUST-004,Ananya Patel,Consumer,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,1147.5,3,0.15,93.78,Debit Card
+ORD-00437,11-11-2025,15-11-2025,CUST-004,Ananya Patel,Small Business,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,58000,5,0.2,11338.73,Cash on Delivery
+ORD-00438,07-12-2025,13-12-2025,CUST-005,Vihaan Rao,Corporate,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,41325,3,0.05,6387.8,Credit Card
+ORD-00439,30-03-2025,05-04-2025,CUST-001,Aarav Sharma,Corporate,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,459.91,Net Banking
+ORD-00440,06-06-2025,08-06-2025,CUST-009,Arjun Das,Corporate,Karnataka,Bengaluru,South,P-007,Furniture,Storage,Bookshelf,10500,3,0,2253.17,UPI
+ORD-00441,05-10-2025,11-10-2025,CUST-009,Arjun Das,Small Business,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,26.23,Cash on Delivery
+ORD-00442,19-10-2025,20-10-2025,CUST-005,Vihaan Rao,Consumer,Rajasthan,Jaipur,North,P-009,Office Supplies,Stationery,Pen Set,408,4,0.15,92.26,Debit Card
+ORD-00443,29-09-2025,30-09-2025,CUST-003,Ishaan Kumar,Corporate,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,768,3,0.2,75.94,Debit Card
+ORD-00444,24-03-2025,26-03-2025,CUST-007,Aditya Nair,Corporate,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,5700,5,0.05,691.51,Credit Card
+ORD-00445,22-10-2025,25-10-2025,CUST-003,Ishaan Kumar,Corporate,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,31000,5,0,5113.89,Debit Card
+ORD-00446,13-06-2025,15-06-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,342,2,0.05,54.34,Debit Card
+ORD-00447,26-10-2025,31-10-2025,CUST-002,Diya Reddy,Corporate,Uttar Pradesh,Lucknow,North,P-006,Furniture,Tables,Study Table,24800,4,0,5210.86,Cash on Delivery
+ORD-00448,01-08-2025,05-08-2025,CUST-004,Ananya Patel,Small Business,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,178.76,Net Banking
+ORD-00449,06-07-2025,07-07-2025,CUST-003,Ishaan Kumar,Consumer,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,10450,5,0.05,2274.42,Cash on Delivery
+ORD-00450,02-03-2025,07-03-2025,CUST-006,Saanvi Gupta,Small Business,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,289.49,Cash on Delivery
+ORD-00451,14-07-2025,15-07-2025,CUST-011,Reyansh Mehta,Consumer,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,204,2,0.15,34.56,Debit Card
+ORD-00452,25-03-2025,28-03-2025,CUST-007,Aditya Nair,Consumer,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,92.91,Credit Card
+ORD-00453,20-02-2025,21-02-2025,CUST-004,Ananya Patel,Corporate,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,72500,5,0,10921.09,Cash on Delivery
+ORD-00454,23-07-2025,27-07-2025,CUST-005,Vihaan Rao,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,1657.5,3,0.15,163.36,Debit Card
+ORD-00455,28-09-2025,04-10-2025,CUST-006,Saanvi Gupta,Corporate,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,58000,4,0,7464.1,Cash on Delivery
+ORD-00456,20-04-2025,22-04-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,203.6,Debit Card
+ORD-00457,13-07-2025,15-07-2025,CUST-010,Aadhya Iyer,Consumer,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,52200,4,0.1,2799.06,Cash on Delivery
+ORD-00458,07-10-2025,13-10-2025,CUST-007,Aditya Nair,Small Business,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,24650,2,0.15,1694.8,UPI
+ORD-00459,13-01-2025,19-01-2025,CUST-010,Aadhya Iyer,Consumer,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,11160,2,0.1,2259.64,UPI
+ORD-00460,19-10-2025,25-10-2025,CUST-007,Aditya Nair,Corporate,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,2025,5,0.1,343.91,Debit Card
+ORD-00461,02-12-2025,06-12-2025,CUST-006,Saanvi Gupta,Corporate,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,11.61,Cash on Delivery
+ORD-00462,04-09-2025,05-09-2025,CUST-007,Aditya Nair,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,24800,5,0.2,1298.44,Net Banking
+ORD-00463,18-01-2025,20-01-2025,CUST-003,Ishaan Kumar,Corporate,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1710,4,0.05,294.5,Debit Card
+ORD-00464,19-02-2025,22-02-2025,CUST-002,Diya Reddy,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,2200,1,0,390.63,Credit Card
+ORD-00465,10-09-2025,12-09-2025,CUST-004,Ananya Patel,Corporate,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,52200,4,0.1,11587.96,Credit Card
+ORD-00466,28-01-2025,31-01-2025,CUST-007,Aditya Nair,Consumer,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,1440,4,0.2,272.62,Debit Card
+ORD-00467,09-05-2025,13-05-2025,CUST-007,Aditya Nair,Consumer,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,139.01,Debit Card
+ORD-00468,06-08-2025,10-08-2025,CUST-008,Myra Singh,Corporate,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,75.24,Net Banking
+ORD-00469,02-03-2025,03-03-2025,CUST-010,Aadhya Iyer,Corporate,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,12325,1,0.15,2048.43,UPI
+ORD-00470,23-07-2025,27-07-2025,CUST-006,Saanvi Gupta,Consumer,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,142.65,Cash on Delivery
+ORD-00471,05-09-2025,09-09-2025,CUST-010,Aadhya Iyer,Small Business,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,1760,1,0.2,380.43,Net Banking
+ORD-00472,22-03-2025,27-03-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,27900,5,0.1,2215,Debit Card
+ORD-00473,29-10-2025,03-11-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,22320,4,0.1,3682.03,Credit Card
+ORD-00474,17-01-2025,19-01-2025,CUST-007,Aditya Nair,Small Business,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,18240,4,0.05,2373.89,Credit Card
+ORD-00475,03-08-2025,09-08-2025,CUST-010,Aadhya Iyer,Small Business,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,29000,2,0,5901.54,Credit Card
+ORD-00476,07-06-2025,09-06-2025,CUST-008,Myra Singh,Consumer,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,24000,5,0,4838.57,Cash on Delivery
+ORD-00477,07-06-2025,09-06-2025,CUST-006,Saanvi Gupta,Small Business,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,684,4,0.05,85.76,Debit Card
+ORD-00478,08-02-2025,11-02-2025,CUST-003,Ishaan Kumar,Corporate,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,6600,3,0,871.78,Debit Card
+ORD-00479,14-01-2025,19-01-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,6840,4,0.05,318.42,Credit Card
+ORD-00480,21-03-2025,22-03-2025,CUST-012,Kiara Joshi,Corporate,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2280,2,0.05,338.14,UPI
+ORD-00481,04-02-2025,06-02-2025,CUST-002,Diya Reddy,Consumer,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,574.85,Credit Card
+ORD-00482,10-12-2025,13-12-2025,CUST-005,Vihaan Rao,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,51.55,Cash on Delivery
+ORD-00483,11-08-2025,15-08-2025,CUST-007,Aditya Nair,Corporate,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,900,5,0,220.41,Credit Card
+ORD-00484,03-06-2025,04-06-2025,CUST-011,Reyansh Mehta,Corporate,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,288,2,0.2,14.36,Cash on Delivery
+ORD-00485,25-08-2025,27-08-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,24000,5,0,5629.75,Debit Card
+ORD-00486,24-02-2025,28-02-2025,CUST-008,Myra Singh,Consumer,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,324,3,0.1,40.9,UPI
+ORD-00487,08-11-2025,14-11-2025,CUST-010,Aadhya Iyer,Corporate,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,13050,1,0.1,3065.16,UPI
+ORD-00488,04-09-2025,08-09-2025,CUST-011,Reyansh Mehta,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1080,1,0.1,185.54,Debit Card
+ORD-00489,12-09-2025,16-09-2025,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,14400,3,0,2341.83,Cash on Delivery
+ORD-00490,22-06-2025,27-06-2025,CUST-012,Kiara Joshi,Corporate,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,240,2,0,23.74,UPI
+ORD-00491,23-03-2025,24-03-2025,CUST-002,Diya Reddy,Small Business,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,9000,5,0,960.48,Debit Card
+ORD-00492,19-10-2025,20-10-2025,CUST-002,Diya Reddy,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,9350,5,0.15,544.32,Net Banking
+ORD-00493,30-11-2025,05-12-2025,CUST-003,Ishaan Kumar,Corporate,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,293.06,UPI
+ORD-00494,30-11-2025,01-12-2025,CUST-004,Ananya Patel,Small Business,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,46400,4,0.2,1863.07,Debit Card
+ORD-00495,18-07-2025,21-07-2025,CUST-002,Diya Reddy,Small Business,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,4400,2,0,724.98,UPI
+ORD-00496,26-08-2025,28-08-2025,CUST-004,Ananya Patel,Corporate,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,4960,1,0.2,600.88,Cash on Delivery
+ORD-00497,17-09-2025,19-09-2025,CUST-003,Ishaan Kumar,Small Business,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,91.94,Credit Card
+ORD-00498,10-08-2025,12-08-2025,CUST-009,Arjun Das,Small Business,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,74.57,Debit Card
+ORD-00499,11-08-2025,15-08-2025,CUST-012,Kiara Joshi,Small Business,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4080,4,0.15,364.79,Debit Card
+ORD-00500,22-06-2025,27-06-2025,CUST-011,Reyansh Mehta,Small Business,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,14000,4,0,3441.88,UPI
+ORD-00501,05-08-2025,08-08-2025,CUST-008,Myra Singh,Corporate,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,576,2,0.1,29.89,Net Banking
+ORD-00502,10-02-2025,12-02-2025,CUST-008,Myra Singh,Consumer,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,153,1,0.15,13.17,Cash on Delivery
+ORD-00503,12-09-2025,16-09-2025,CUST-006,Saanvi Gupta,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,576,2,0.1,129.39,UPI
+ORD-00504,27-03-2025,30-03-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,3960,2,0.1,514.2,Debit Card
+ORD-00505,21-02-2025,24-02-2025,CUST-003,Ishaan Kumar,Corporate,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,3740,2,0.15,553.46,Credit Card
+ORD-00506,24-01-2025,27-01-2025,CUST-006,Saanvi Gupta,Consumer,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,158.13,Net Banking
+ORD-00507,02-01-2025,04-01-2025,CUST-009,Arjun Das,Consumer,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,162,1,0.1,17.97,Cash on Delivery
+ORD-00508,13-06-2025,16-06-2025,CUST-009,Arjun Das,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,1024,4,0.2,114.89,Net Banking
+ORD-00509,01-04-2025,03-04-2025,CUST-009,Arjun Das,Consumer,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,9000,5,0,1617.21,Net Banking
+ORD-00510,30-06-2025,03-07-2025,CUST-008,Myra Singh,Corporate,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,67.04,Credit Card
+ORD-00511,11-06-2025,12-06-2025,CUST-003,Ishaan Kumar,Consumer,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,306,2,0.15,31.3,Debit Card
+ORD-00512,08-03-2025,09-03-2025,CUST-011,Reyansh Mehta,Corporate,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,18240,4,0.05,834.51,Cash on Delivery
+ORD-00513,22-09-2025,23-09-2025,CUST-001,Aarav Sharma,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,1280,5,0.2,112,Net Banking
+ORD-00514,08-04-2025,10-04-2025,CUST-002,Diya Reddy,Consumer,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,360,2,0,65.47,Net Banking
+ORD-00515,26-04-2025,02-05-2025,CUST-010,Aadhya Iyer,Small Business,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,608,2,0.05,92.33,Cash on Delivery
+ORD-00516,01-12-2025,03-12-2025,CUST-005,Vihaan Rao,Small Business,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1800,5,0.2,203.58,UPI
+ORD-00517,23-05-2025,27-05-2025,CUST-004,Ananya Patel,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,577.54,UPI
+ORD-00518,05-10-2025,07-10-2025,CUST-001,Aarav Sharma,Small Business,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,656.39,Net Banking
+ORD-00519,09-12-2025,11-12-2025,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,29000,2,0,5574.74,Net Banking
+ORD-00520,19-08-2025,20-08-2025,CUST-001,Aarav Sharma,Small Business,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,5580,1,0.1,497.3,Credit Card
+ORD-00521,02-05-2025,07-05-2025,CUST-008,Myra Singh,Small Business,Rajasthan,Jaipur,North,P-002,Electronics,Accessories,Bluetooth Keyboard,2280,2,0.05,183.73,UPI
+ORD-00522,17-02-2025,21-02-2025,CUST-004,Ananya Patel,Consumer,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,11200,4,0.2,1180.02,Cash on Delivery
+ORD-00523,16-01-2025,18-01-2025,CUST-007,Aditya Nair,Corporate,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,4080,4,0.15,800.14,UPI
+ORD-00524,18-05-2025,19-05-2025,CUST-001,Aarav Sharma,Consumer,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,159.49,UPI
+ORD-00525,22-08-2025,23-08-2025,CUST-004,Ananya Patel,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,1152,4,0.1,238.1,UPI
+ORD-00526,07-08-2025,09-08-2025,CUST-005,Vihaan Rao,Corporate,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,1300,2,0,113.4,Credit Card
+ORD-00527,21-01-2025,26-01-2025,CUST-001,Aarav Sharma,Consumer,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,3250,5,0,800.95,Cash on Delivery
+ORD-00528,18-09-2025,19-09-2025,CUST-012,Kiara Joshi,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4320,4,0.1,234.31,UPI
+ORD-00529,09-08-2025,11-08-2025,CUST-007,Aditya Nair,Corporate,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,2925,5,0.1,518.17,Cash on Delivery
+ORD-00530,15-01-2025,16-01-2025,CUST-006,Saanvi Gupta,Consumer,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,570,5,0.05,24.72,Debit Card
+ORD-00531,04-04-2025,09-04-2025,CUST-008,Myra Singh,Small Business,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,5400,3,0,332.31,UPI
+ORD-00532,12-11-2025,13-11-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-009,Office Supplies,Stationery,Pen Set,120,1,0,10.68,UPI
+ORD-00533,13-09-2025,15-09-2025,CUST-003,Ishaan Kumar,Corporate,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,13300,4,0.05,2041.58,UPI
+ORD-00534,07-12-2025,11-12-2025,CUST-007,Aditya Nair,Small Business,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,3840,4,0.2,780.81,Net Banking
+ORD-00535,02-06-2025,03-06-2025,CUST-007,Aditya Nair,Small Business,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,129.42,UPI
+ORD-00536,13-09-2025,19-09-2025,CUST-008,Myra Singh,Small Business,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,1110.88,Net Banking
+ORD-00537,05-01-2025,10-01-2025,CUST-004,Ananya Patel,Corporate,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,9600,2,0,1006.55,Cash on Delivery
+ORD-00538,11-09-2025,13-09-2025,CUST-001,Aarav Sharma,Corporate,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,272,1,0.15,44.32,UPI
+ORD-00539,26-06-2025,28-06-2025,CUST-004,Ananya Patel,Corporate,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,540,3,0,82.98,UPI
+ORD-00540,18-02-2025,21-02-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,726.25,Credit Card
+ORD-00541,25-07-2025,30-07-2025,CUST-008,Myra Singh,Small Business,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,164.18,Debit Card
+ORD-00542,20-10-2025,24-10-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,22800,5,0.05,5398.4,Debit Card
+ORD-00543,28-06-2025,03-07-2025,CUST-005,Vihaan Rao,Small Business,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,1870,1,0.15,89.36,Credit Card
+ORD-00544,16-01-2025,17-01-2025,CUST-004,Ananya Patel,Consumer,Karnataka,Bengaluru,South,P-007,Furniture,Storage,Bookshelf,3150,1,0.1,155.47,Debit Card
+ORD-00545,25-03-2025,28-03-2025,CUST-011,Reyansh Mehta,Consumer,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,4080,1,0.15,888.66,UPI
+ORD-00546,06-08-2025,08-08-2025,CUST-012,Kiara Joshi,Corporate,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,1139.34,Cash on Delivery
+ORD-00547,14-07-2025,15-07-2025,CUST-003,Ishaan Kumar,Corporate,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,12400,2,0,2268.31,UPI
+ORD-00548,04-02-2025,05-02-2025,CUST-001,Aarav Sharma,Consumer,Karnataka,Bengaluru,South,P-004,Electronics,Audio,Bluetooth Headphones,1980,1,0.1,318.18,Debit Card
+ORD-00549,08-06-2025,11-06-2025,CUST-001,Aarav Sharma,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,325.74,Debit Card
+ORD-00550,19-12-2025,22-12-2025,CUST-003,Ishaan Kumar,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,23560,4,0.05,3259.4,UPI
+ORD-00551,27-04-2025,30-04-2025,CUST-002,Diya Reddy,Corporate,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,2880,2,0.2,471.57,UPI
+ORD-00552,10-01-2025,13-01-2025,CUST-012,Kiara Joshi,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,461.52,Cash on Delivery
+ORD-00553,14-08-2025,17-08-2025,CUST-007,Aditya Nair,Small Business,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,7000,2,0,1382.44,UPI
+ORD-00554,24-04-2025,26-04-2025,CUST-002,Diya Reddy,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,1140,1,0.05,209.8,Cash on Delivery
+ORD-00555,06-11-2025,12-11-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,459,3,0.15,59.12,Credit Card
+ORD-00556,11-04-2025,16-04-2025,CUST-001,Aarav Sharma,Consumer,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,222.01,Credit Card
+ORD-00557,19-11-2025,24-11-2025,CUST-005,Vihaan Rao,Small Business,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,6300,2,0.1,649.08,Cash on Delivery
+ORD-00558,07-02-2025,12-02-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3240,3,0.1,628.9,Debit Card
+ORD-00559,24-05-2025,30-05-2025,CUST-011,Reyansh Mehta,Consumer,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,320,1,0,18.48,Credit Card
+ORD-00560,11-05-2025,15-05-2025,CUST-003,Ishaan Kumar,Consumer,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,17670,3,0.05,3146.82,Net Banking
+ORD-00561,07-05-2025,09-05-2025,CUST-011,Reyansh Mehta,Small Business,Karnataka,Bengaluru,South,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,581.76,Credit Card
+ORD-00562,25-08-2025,28-08-2025,CUST-008,Myra Singh,Corporate,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,114,1,0.05,25.2,UPI
+ORD-00563,01-03-2025,04-03-2025,CUST-011,Reyansh Mehta,Corporate,Telangana,Hyderabad,South,P-011,Office Supplies,Accessories,Desk Organizer,1282.5,3,0.05,57.1,Cash on Delivery
+ORD-00564,15-12-2025,16-12-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,10540,2,0.15,2234.25,Debit Card
+ORD-00565,08-09-2025,14-09-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,34800,3,0.2,3753.33,Credit Card
+ORD-00566,13-09-2025,15-09-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,1188.53,Cash on Delivery
+ORD-00567,10-02-2025,11-02-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,114.11,Cash on Delivery
+ORD-00568,28-11-2025,29-11-2025,CUST-006,Saanvi Gupta,Corporate,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,14875,5,0.15,1943.86,Credit Card
+ORD-00569,06-02-2025,11-02-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,14000,4,0,2131.28,UPI
+ORD-00570,26-03-2025,29-03-2025,CUST-006,Saanvi Gupta,Consumer,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,291.43,Cash on Delivery
+ORD-00571,05-05-2025,07-05-2025,CUST-004,Ananya Patel,Corporate,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1710,4,0.05,125.41,Debit Card
+ORD-00572,17-11-2025,22-11-2025,CUST-009,Arjun Das,Consumer,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,5100,5,0.15,714.03,Debit Card
+ORD-00573,01-04-2025,06-04-2025,CUST-011,Reyansh Mehta,Corporate,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,1620,1,0.1,163.23,Credit Card
+ORD-00574,06-08-2025,08-08-2025,CUST-006,Saanvi Gupta,Small Business,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,1300,2,0,75.51,Credit Card
+ORD-00575,03-05-2025,04-05-2025,CUST-002,Diya Reddy,Small Business,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1530,4,0.15,142.47,Cash on Delivery
+ORD-00576,24-07-2025,28-07-2025,CUST-001,Aarav Sharma,Corporate,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,120,1,0,29.78,Net Banking
+ORD-00577,26-11-2025,27-11-2025,CUST-004,Ananya Patel,Corporate,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,1530,1,0.15,180.13,Net Banking
+ORD-00578,16-04-2025,21-04-2025,CUST-005,Vihaan Rao,Corporate,Maharashtra,Mumbai,West,P-001,Electronics,Accessories,Wireless Mouse,2210,4,0.15,334.69,Credit Card
+ORD-00579,19-12-2025,24-12-2025,CUST-006,Saanvi Gupta,Corporate,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,6270,3,0.05,959.1,Debit Card
+ORD-00580,07-06-2025,12-06-2025,CUST-005,Vihaan Rao,Consumer,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,14000,5,0.2,2889.91,Debit Card
+ORD-00581,15-09-2025,16-09-2025,CUST-004,Ananya Patel,Consumer,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,27900,5,0.1,4882.39,Net Banking
+ORD-00582,30-09-2025,05-10-2025,CUST-003,Ishaan Kumar,Small Business,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,228,2,0.05,36.52,UPI
+ORD-00583,11-08-2025,14-08-2025,CUST-012,Kiara Joshi,Small Business,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,382.5,1,0.15,65.37,Net Banking
+ORD-00584,08-11-2025,14-11-2025,CUST-005,Vihaan Rao,Corporate,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,12960,3,0.1,455.26,Net Banking
+ORD-00585,26-07-2025,31-07-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,50.12,Credit Card
+ORD-00586,16-09-2025,17-09-2025,CUST-007,Aditya Nair,Small Business,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,7200,5,0.2,1467.23,Net Banking
+ORD-00587,04-03-2025,05-03-2025,CUST-011,Reyansh Mehta,Corporate,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,459,3,0.15,60.44,Cash on Delivery
+ORD-00588,20-05-2025,25-05-2025,CUST-011,Reyansh Mehta,Small Business,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,3420,3,0.05,219.62,UPI
+ORD-00589,26-06-2025,29-06-2025,CUST-005,Vihaan Rao,Consumer,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,65.11,UPI
+ORD-00590,18-10-2025,22-10-2025,CUST-008,Myra Singh,Consumer,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,14.23,Credit Card
+ORD-00591,18-07-2025,22-07-2025,CUST-005,Vihaan Rao,Corporate,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,261.01,Debit Card
+ORD-00592,31-12-2025,01-01-2026,CUST-006,Saanvi Gupta,Corporate,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,5270,1,0.15,1055.25,Debit Card
+ORD-00593,09-07-2025,11-07-2025,CUST-004,Ananya Patel,Corporate,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,8160,2,0.15,1037.59,Cash on Delivery
+ORD-00594,07-07-2025,11-07-2025,CUST-007,Aditya Nair,Small Business,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,648,4,0.1,139.9,UPI
+ORD-00595,24-10-2025,29-10-2025,CUST-004,Ananya Patel,Consumer,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,8550,5,0.05,1794.99,Credit Card
+ORD-00596,21-02-2025,23-02-2025,CUST-003,Ishaan Kumar,Corporate,Rajasthan,Jaipur,North,P-010,Office Supplies,Paper,A4 Paper Ream,608,2,0.05,65.03,Credit Card
+ORD-00597,04-04-2025,09-04-2025,CUST-002,Diya Reddy,Corporate,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,260.03,Net Banking
+ORD-00598,21-09-2025,24-09-2025,CUST-008,Myra Singh,Consumer,West Bengal,Kolkata,East,P-005,Furniture,Chairs,Office Chair,20400,5,0.15,2154.02,Debit Card
+ORD-00599,17-04-2025,20-04-2025,CUST-009,Arjun Das,Corporate,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,1600,5,0,337.92,UPI
+ORD-00600,31-12-2025,04-01-2026,CUST-004,Ananya Patel,Consumer,Delhi,Unknown,North,P-001,Electronics,Accessories,Wireless Mouse,2762.5,5,0.15,601.55,Debit Card
+ORD-00601,17-02-2025,18-02-2025,CUST-009,Arjun Das,Small Business,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,6600,3,0,1564.93,UPI
+ORD-00602,31-03-2025,04-04-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,217.45,Credit Card
+ORD-00603,21-11-2025,27-11-2025,CUST-007,Aditya Nair,Corporate,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,648,4,0.1,70.05,UPI
+ORD-00604,18-12-2025,22-12-2025,CUST-011,Reyansh Mehta,Consumer,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,8800,4,0,1233.61,Cash on Delivery
+ORD-00605,24-07-2025,29-07-2025,CUST-005,Vihaan Rao,Consumer,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,540,5,0.1,88.31,UPI
+ORD-00606,19-12-2025,23-12-2025,CUST-003,Ishaan Kumar,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3420,3,0.05,548.24,UPI
+ORD-00607,21-03-2025,23-03-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,1440,5,0.1,130.05,UPI
+ORD-00608,06-03-2025,09-03-2025,CUST-002,Diya Reddy,Consumer,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,272,1,0.15,26.52,Credit Card
+ORD-00609,10-11-2025,15-11-2025,CUST-004,Ananya Patel,Corporate,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,29000,2,0,3243.65,Credit Card
+ORD-00610,31-01-2025,04-02-2025,CUST-010,Aadhya Iyer,Corporate,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,456.44,UPI
+ORD-00611,28-11-2025,01-12-2025,CUST-003,Ishaan Kumar,Consumer,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,65250,5,0.1,5421.93,Debit Card
+ORD-00612,16-02-2025,22-02-2025,CUST-005,Vihaan Rao,Small Business,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,26100,2,0.1,2792.35,Net Banking
+ORD-00613,07-05-2025,13-05-2025,CUST-009,Arjun Das,Small Business,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,687.46,Debit Card
+ORD-00614,20-01-2025,21-01-2025,CUST-004,Ananya Patel,Small Business,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,8800,4,0,1189.25,Debit Card
+ORD-00615,04-02-2025,08-02-2025,CUST-002,Diya Reddy,Corporate,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,23200,2,0.2,3318.23,Credit Card
+ORD-00616,08-08-2025,12-08-2025,CUST-009,Arjun Das,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,108.45,Debit Card
+ORD-00617,18-01-2025,21-01-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,458.06,Credit Card
+ORD-00618,07-09-2025,11-09-2025,CUST-006,Saanvi Gupta,Consumer,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,3500,1,0,406.89,Net Banking
+ORD-00619,25-09-2025,30-09-2025,CUST-010,Aadhya Iyer,Corporate,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,26350,5,0.15,5953.77,Net Banking
+ORD-00620,31-10-2025,03-11-2025,CUST-011,Reyansh Mehta,Corporate,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,1530,4,0.15,328.09,Debit Card
+ORD-00621,07-07-2025,12-07-2025,CUST-002,Diya Reddy,Small Business,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,855,5,0.05,176.51,Net Banking
+ORD-00622,01-04-2025,05-04-2025,CUST-011,Reyansh Mehta,Consumer,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,6120,4,0.15,1314.3,Cash on Delivery
+ORD-00623,31-07-2025,06-08-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,2800,1,0.2,198.81,Net Banking
+ORD-00624,11-06-2025,15-06-2025,CUST-012,Kiara Joshi,Small Business,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,141.63,Debit Card
+ORD-00625,19-09-2025,21-09-2025,CUST-001,Aarav Sharma,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2040,2,0.15,182.41,Credit Card
+ORD-00626,06-07-2025,11-07-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3060,3,0.15,368.49,Credit Card
+ORD-00627,12-04-2025,13-04-2025,CUST-006,Saanvi Gupta,Corporate,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,11000,5,0,2723.99,Credit Card
+ORD-00628,01-04-2025,06-04-2025,CUST-005,Vihaan Rao,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1020,1,0.15,132.61,Credit Card
+ORD-00629,19-08-2025,23-08-2025,CUST-003,Ishaan Kumar,Corporate,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,720,5,0.2,112.42,Cash on Delivery
+ORD-00630,29-06-2025,02-07-2025,CUST-006,Saanvi Gupta,Consumer,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,258.05,Cash on Delivery
+ORD-00631,02-11-2025,04-11-2025,CUST-008,Myra Singh,Small Business,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,929.77,Cash on Delivery
+ORD-00632,16-02-2025,22-02-2025,CUST-003,Ishaan Kumar,Small Business,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,3240,2,0.1,256.97,Credit Card
+ORD-00633,26-02-2025,27-02-2025,CUST-001,Aarav Sharma,Corporate,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,1755,3,0.1,289.19,Net Banking
+ORD-00634,10-04-2025,11-04-2025,CUST-008,Myra Singh,Corporate,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,4800,1,0,539.89,UPI
+ORD-00635,27-02-2025,02-03-2025,CUST-004,Ananya Patel,Consumer,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,519.8,Net Banking
+ORD-00636,20-02-2025,26-02-2025,CUST-012,Kiara Joshi,Consumer,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,10500,3,0,1429.86,Credit Card
+ORD-00637,13-04-2025,14-04-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,21080,4,0.15,3819.77,Net Banking
+ORD-00638,12-01-2025,16-01-2025,CUST-002,Diya Reddy,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,12600,4,0.1,1123.27,Credit Card
+ORD-00639,16-08-2025,20-08-2025,CUST-010,Aadhya Iyer,Corporate,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,4860,3,0.1,572.26,Debit Card
+ORD-00640,10-06-2025,15-06-2025,CUST-004,Ananya Patel,Corporate,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,8800,4,0,1839.25,Credit Card
+ORD-00641,23-08-2025,27-08-2025,CUST-005,Vihaan Rao,Small Business,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,97.99,Debit Card
+ORD-00642,15-09-2025,19-09-2025,CUST-005,Vihaan Rao,Corporate,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,240,2,0,32.35,Credit Card
+ORD-00643,23-05-2025,26-05-2025,CUST-012,Kiara Joshi,Consumer,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,19200,4,0,4048.48,Debit Card
+ORD-00644,30-01-2025,31-01-2025,CUST-009,Arjun Das,Consumer,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,360,3,0,66.67,Credit Card
+ORD-00645,29-04-2025,01-05-2025,CUST-003,Ishaan Kumar,Small Business,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,5400,3,0,939.72,Debit Card
+ORD-00646,16-03-2025,17-03-2025,CUST-002,Diya Reddy,Corporate,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,4800,1,0,1199.08,Debit Card
+ORD-00647,14-12-2025,15-12-2025,CUST-003,Ishaan Kumar,Corporate,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,617.5,1,0.05,114.85,Cash on Delivery
+ORD-00648,19-06-2025,21-06-2025,CUST-006,Saanvi Gupta,Consumer,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,600,5,0,148.43,Cash on Delivery
+ORD-00649,03-04-2025,07-04-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,1620,1,0.1,223.84,Debit Card
+ORD-00650,15-08-2025,20-08-2025,CUST-011,Reyansh Mehta,Corporate,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,3420,2,0.05,236.66,UPI
+ORD-00651,23-10-2025,28-10-2025,CUST-006,Saanvi Gupta,Corporate,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4320,4,0.1,474.65,Net Banking
+ORD-00652,18-11-2025,22-11-2025,CUST-002,Diya Reddy,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,816,3,0.15,105.89,Debit Card
+ORD-00653,22-05-2025,26-05-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,900,2,0,138.37,Debit Card
+ORD-00654,07-06-2025,10-06-2025,CUST-005,Vihaan Rao,Consumer,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,306,2,0.15,29.59,Cash on Delivery
+ORD-00655,24-07-2025,26-07-2025,CUST-001,Aarav Sharma,Consumer,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,36975,3,0.15,2043.62,Cash on Delivery
+ORD-00656,02-08-2025,04-08-2025,CUST-008,Myra Singh,Consumer,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,10500,3,0,1568.89,Credit Card
+ORD-00657,25-08-2025,28-08-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,14400,3,0,930.36,UPI
+ORD-00658,11-08-2025,16-08-2025,CUST-010,Aadhya Iyer,Small Business,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,12325,1,0.15,856,UPI
+ORD-00659,18-04-2025,19-04-2025,CUST-011,Reyansh Mehta,Small Business,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,1080,3,0.2,225.58,Net Banking
+ORD-00660,05-08-2025,07-08-2025,CUST-002,Diya Reddy,Consumer,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2600,5,0.2,107.12,Credit Card
+ORD-00661,17-02-2025,18-02-2025,CUST-005,Vihaan Rao,Corporate,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,8800,4,0,1046.96,UPI
+ORD-00662,27-02-2025,01-03-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,18600,3,0,4478.32,UPI
+ORD-00663,13-03-2025,17-03-2025,CUST-012,Kiara Joshi,Corporate,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,3500,1,0,213.34,UPI
+ORD-00664,26-08-2025,29-08-2025,CUST-009,Arjun Das,Consumer,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,5890,1,0.05,935.03,Credit Card
+ORD-00665,27-01-2025,30-01-2025,CUST-001,Aarav Sharma,Corporate,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,9120,2,0.05,2194.17,Cash on Delivery
+ORD-00666,04-06-2025,09-06-2025,CUST-011,Reyansh Mehta,Consumer,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,175.58,UPI
+ORD-00667,15-06-2025,20-06-2025,CUST-009,Arjun Das,Consumer,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,463.73,Credit Card
+ORD-00668,29-03-2025,31-03-2025,CUST-012,Kiara Joshi,Small Business,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1350,3,0,201.23,UPI
+ORD-00669,12-08-2025,14-08-2025,CUST-005,Vihaan Rao,Corporate,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,566.29,UPI
+ORD-00670,20-07-2025,24-07-2025,CUST-006,Saanvi Gupta,Consumer,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,6650,2,0.05,399.32,Net Banking
+ORD-00671,12-03-2025,15-03-2025,CUST-011,Reyansh Mehta,Consumer,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,23200,2,0.2,4159.61,Cash on Delivery
+ORD-00672,30-08-2025,03-09-2025,CUST-006,Saanvi Gupta,Consumer,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,432,3,0.2,52.78,Credit Card
+ORD-00673,19-07-2025,24-07-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,17.98,Cash on Delivery
+ORD-00674,27-10-2025,02-11-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,12240,3,0.15,667.77,Cash on Delivery
+ORD-00675,05-04-2025,09-04-2025,CUST-010,Aadhya Iyer,Consumer,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,12400,2,0,1529.48,Net Banking
+ORD-00676,02-09-2025,04-09-2025,CUST-006,Saanvi Gupta,Consumer,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,5130,3,0.05,1067.75,Cash on Delivery
+ORD-00677,14-12-2025,15-12-2025,CUST-003,Ishaan Kumar,Small Business,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,3740,2,0.15,826.03,Net Banking
+ORD-00678,02-08-2025,04-08-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,1020,1,0.15,85.44,Net Banking
+ORD-00679,08-03-2025,13-03-2025,CUST-010,Aadhya Iyer,Small Business,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,96.33,UPI
+ORD-00680,29-05-2025,01-06-2025,CUST-002,Diya Reddy,Small Business,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,155.02,Debit Card
+ORD-00681,11-04-2025,13-04-2025,CUST-003,Ishaan Kumar,Small Business,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,19200,4,0,3034.15,Cash on Delivery
+ORD-00682,14-08-2025,15-08-2025,CUST-004,Ananya Patel,Small Business,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,3500,1,0,245.67,Net Banking
+ORD-00683,10-03-2025,11-03-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,900,2,0,151.39,Net Banking
+ORD-00684,27-11-2025,30-11-2025,CUST-005,Vihaan Rao,Corporate,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,31.74,Credit Card
+ORD-00685,04-02-2025,10-02-2025,CUST-004,Ananya Patel,Corporate,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,1620,4,0.1,353.27,Debit Card
+ORD-00686,30-10-2025,05-11-2025,CUST-004,Ananya Patel,Consumer,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,7920,4,0.1,1493.49,Credit Card
+ORD-00687,12-11-2025,18-11-2025,CUST-011,Reyansh Mehta,Corporate,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,342,2,0.05,79.59,Net Banking
+ORD-00688,21-05-2025,24-05-2025,CUST-008,Myra Singh,Small Business,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,345.95,Debit Card
+ORD-00689,28-11-2025,02-12-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-010,Office Supplies,Paper,A4 Paper Ream,1152,4,0.1,138.8,Debit Card
+ORD-00690,08-01-2025,09-01-2025,CUST-002,Diya Reddy,Consumer,Maharashtra,Mumbai,West,P-007,Furniture,Storage,Bookshelf,8925,3,0.15,1511.49,Net Banking
+ORD-00691,13-07-2025,18-07-2025,CUST-008,Myra Singh,Corporate,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,4560,1,0.05,626.47,Credit Card
+ORD-00692,09-09-2025,14-09-2025,CUST-001,Aarav Sharma,Corporate,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,1852.5,3,0.05,171.35,Debit Card
+ORD-00693,23-06-2025,28-06-2025,CUST-004,Ananya Patel,Consumer,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,18600,3,0,4306.63,UPI
+ORD-00694,17-03-2025,21-03-2025,CUST-009,Arjun Das,Consumer,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,18600,3,0,4129.22,Credit Card
+ORD-00695,01-04-2025,06-04-2025,CUST-002,Diya Reddy,Corporate,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,25.62,Debit Card
+ORD-00696,15-09-2025,17-09-2025,CUST-011,Reyansh Mehta,Consumer,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,9000,5,0,1870.3,Debit Card
+ORD-00697,26-12-2025,01-01-2026,CUST-005,Vihaan Rao,Small Business,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,105.66,UPI
+ORD-00698,26-06-2025,29-06-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,510,5,0.15,24.65,UPI
+ORD-00699,30-06-2025,02-07-2025,CUST-003,Ishaan Kumar,Corporate,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,85.1,Cash on Delivery
+ORD-00700,09-07-2025,15-07-2025,CUST-011,Reyansh Mehta,Small Business,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,1870,1,0.15,116.88,UPI
+ORD-00701,22-10-2025,28-10-2025,CUST-009,Arjun Das,Small Business,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,13050,1,0.1,2404.28,Net Banking
+ORD-00702,23-01-2025,27-01-2025,CUST-003,Ishaan Kumar,Consumer,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,43500,3,0,8258.66,Credit Card
+ORD-00703,11-02-2025,15-02-2025,CUST-001,Aarav Sharma,Corporate,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,18600,3,0,3455.83,UPI
+ORD-00704,07-09-2025,10-09-2025,CUST-003,Ishaan Kumar,Corporate,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,210.41,UPI
+ORD-00705,15-11-2025,20-11-2025,CUST-010,Aadhya Iyer,Corporate,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,58000,4,0,9357.25,Credit Card
+ORD-00706,12-01-2025,15-01-2025,CUST-009,Arjun Das,Corporate,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,6120,4,0.15,250.51,UPI
+ORD-00707,13-11-2025,16-11-2025,CUST-006,Saanvi Gupta,Small Business,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,12960,3,0.1,2483.17,Cash on Delivery
+ORD-00708,05-07-2025,09-07-2025,CUST-002,Diya Reddy,Consumer,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,24800,4,0,5478.27,UPI
+ORD-00709,20-10-2025,22-10-2025,CUST-012,Kiara Joshi,Corporate,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,29000,2,0,2533.18,Debit Card
+ORD-00710,26-01-2025,01-02-2025,CUST-001,Aarav Sharma,Small Business,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,427.5,1,0.05,99.92,Credit Card
+ORD-00711,21-11-2025,24-11-2025,CUST-007,Aditya Nair,Small Business,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,3060,2,0.15,503.9,Debit Card
+ORD-00712,25-10-2025,29-10-2025,CUST-004,Ananya Patel,Corporate,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,21080,4,0.15,4788.35,Debit Card
+ORD-00713,11-11-2025,12-11-2025,CUST-002,Diya Reddy,Small Business,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,83.81,Cash on Delivery
+ORD-00714,13-09-2025,19-09-2025,CUST-011,Reyansh Mehta,Small Business,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,346.11,UPI
+ORD-00715,27-02-2025,05-03-2025,CUST-001,Aarav Sharma,Small Business,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,559.93,Net Banking
+ORD-00716,24-01-2025,26-01-2025,CUST-003,Ishaan Kumar,Corporate,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1080,1,0.1,212.67,Debit Card
+ORD-00717,04-08-2025,10-08-2025,CUST-003,Ishaan Kumar,Consumer,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,16740,3,0.1,2165.44,Net Banking
+ORD-00718,08-05-2025,13-05-2025,CUST-003,Ishaan Kumar,Consumer,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,289.27,Credit Card
+ORD-00719,18-08-2025,19-08-2025,CUST-010,Aadhya Iyer,Small Business,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,4590,3,0.15,363.61,Cash on Delivery
+ORD-00720,15-08-2025,18-08-2025,CUST-004,Ananya Patel,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,2762.5,5,0.15,547.6,Credit Card
+ORD-00721,21-07-2025,22-07-2025,CUST-008,Myra Singh,Small Business,Rajasthan,Jaipur,North,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,115.6,Debit Card
+ORD-00722,28-09-2025,01-10-2025,CUST-004,Ananya Patel,Corporate,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2600,5,0.2,104.92,Cash on Delivery
+ORD-00723,23-06-2025,24-06-2025,CUST-004,Ananya Patel,Small Business,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,3250,5,0,174.35,UPI
+ORD-00724,24-10-2025,30-10-2025,CUST-010,Aadhya Iyer,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,3500,1,0,572.98,Credit Card
+ORD-00725,13-12-2025,19-12-2025,CUST-007,Aditya Nair,Corporate,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,408,4,0.15,53.62,Cash on Delivery
+ORD-00726,25-01-2025,30-01-2025,CUST-007,Aditya Nair,Consumer,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,58000,4,0,13252.78,Net Banking
+ORD-00727,25-04-2025,30-04-2025,CUST-011,Reyansh Mehta,Small Business,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,4860,3,0.1,406.08,Debit Card
+ORD-00728,24-12-2025,30-12-2025,CUST-012,Kiara Joshi,Small Business,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,104.45,Debit Card
+ORD-00729,07-06-2025,08-06-2025,CUST-006,Saanvi Gupta,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,365.78,UPI
+ORD-00730,03-03-2025,06-03-2025,CUST-012,Kiara Joshi,Consumer,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,165.07,UPI
+ORD-00731,27-04-2025,29-04-2025,CUST-012,Kiara Joshi,Corporate,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,6650,2,0.05,1402.51,Cash on Delivery
+ORD-00732,26-02-2025,03-03-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,7920,4,0.1,595.61,Net Banking
+ORD-00733,27-08-2025,28-08-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,6650,2,0.05,522.48,Net Banking
+ORD-00734,12-10-2025,17-10-2025,CUST-005,Vihaan Rao,Corporate,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4320,4,0.1,167.98,Credit Card
+ORD-00735,06-08-2025,10-08-2025,CUST-010,Aadhya Iyer,Small Business,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,29450,5,0.05,6405.51,UPI
+ORD-00736,20-01-2025,25-01-2025,CUST-006,Saanvi Gupta,Small Business,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,19200,4,0,1946.96,Net Banking
+ORD-00737,06-01-2025,08-01-2025,CUST-012,Kiara Joshi,Corporate,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,3150,1,0.1,302.37,UPI
+ORD-00738,25-03-2025,28-03-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,513,3,0.05,40.96,UPI
+ORD-00739,11-01-2025,17-01-2025,CUST-002,Diya Reddy,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,23200,2,0.2,4321.52,Credit Card
+ORD-00740,27-07-2025,01-08-2025,CUST-009,Arjun Das,Corporate,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,17500,5,0,1912.36,Credit Card
+ORD-00741,25-04-2025,26-04-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,2600,5,0.2,109.01,Debit Card
+ORD-00742,28-06-2025,30-06-2025,CUST-009,Arjun Das,Corporate,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,14400,3,0,3145.66,Cash on Delivery
+ORD-00743,30-08-2025,01-09-2025,CUST-008,Myra Singh,Small Business,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,540,3,0,43.09,Debit Card
+ORD-00744,28-10-2025,02-11-2025,CUST-004,Ananya Patel,Consumer,Uttar Pradesh,Lucknow,North,P-001,Electronics,Accessories,Wireless Mouse,1852.5,3,0.05,199.95,Cash on Delivery
+ORD-00745,25-02-2025,01-03-2025,CUST-008,Myra Singh,Small Business,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,13050,1,0.1,3045.6,Credit Card
+ORD-00746,12-04-2025,13-04-2025,CUST-002,Diya Reddy,Consumer,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,268.44,Net Banking
+ORD-00747,28-03-2025,01-04-2025,CUST-005,Vihaan Rao,Small Business,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,14000,5,0.2,1565.75,Net Banking
+ORD-00748,30-03-2025,02-04-2025,CUST-011,Reyansh Mehta,Consumer,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,1600,5,0,328.27,UPI
+ORD-00749,14-07-2025,20-07-2025,CUST-010,Aadhya Iyer,Small Business,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,5610,3,0.15,1271.93,UPI
+ORD-00750,11-05-2025,17-05-2025,CUST-001,Aarav Sharma,Consumer,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,6270,3,0.05,1340.14,Net Banking
+ORD-00751,16-06-2025,21-06-2025,CUST-006,Saanvi Gupta,Corporate,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,2470,4,0.05,169.51,Credit Card
+ORD-00752,10-03-2025,13-03-2025,CUST-010,Aadhya Iyer,Small Business,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,19200,4,0,3221.71,Debit Card
+ORD-00753,14-02-2025,18-02-2025,CUST-011,Reyansh Mehta,Small Business,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,61.31,Credit Card
+ORD-00754,31-03-2025,05-04-2025,CUST-008,Myra Singh,Small Business,Rajasthan,Jaipur,North,P-010,Office Supplies,Paper,A4 Paper Ream,304,1,0.05,59.94,Cash on Delivery
+ORD-00755,23-07-2025,24-07-2025,CUST-005,Vihaan Rao,Small Business,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,35.37,Debit Card
+ORD-00756,26-04-2025,30-04-2025,CUST-009,Arjun Das,Consumer,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,1216,4,0.05,174.05,UPI
+ORD-00757,12-11-2025,17-11-2025,CUST-001,Aarav Sharma,Consumer,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,8.93,UPI
+ORD-00758,30-06-2025,01-07-2025,CUST-005,Vihaan Rao,Consumer,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,885.61,Credit Card
+ORD-00759,14-04-2025,16-04-2025,CUST-002,Diya Reddy,Corporate,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,108,1,0.1,3.82,Net Banking
+ORD-00760,30-09-2025,06-10-2025,CUST-005,Vihaan Rao,Corporate,Karnataka,Bengaluru,South,P-004,Electronics,Audio,Bluetooth Headphones,7920,4,0.1,315.98,Net Banking
+ORD-00761,30-03-2025,31-03-2025,CUST-008,Myra Singh,Corporate,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,3060,2,0.15,182.31,Net Banking
+ORD-00762,14-01-2025,18-01-2025,CUST-012,Kiara Joshi,Consumer,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,864,3,0.1,82.67,Cash on Delivery
+ORD-00763,13-05-2025,16-05-2025,CUST-010,Aadhya Iyer,Small Business,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,1285.65,UPI
+ORD-00764,28-01-2025,02-02-2025,CUST-011,Reyansh Mehta,Small Business,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,21080,4,0.15,4162.7,Cash on Delivery
+ORD-00765,08-10-2025,09-10-2025,CUST-009,Arjun Das,Consumer,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,288,3,0.2,42.84,Cash on Delivery
+ORD-00766,01-07-2025,07-07-2025,CUST-011,Reyansh Mehta,Consumer,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,58000,4,0,5351.54,Cash on Delivery
+ORD-00767,08-03-2025,14-03-2025,CUST-011,Reyansh Mehta,Corporate,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,11780,2,0.05,1968.64,Cash on Delivery
+ORD-00768,26-08-2025,29-08-2025,CUST-008,Myra Singh,Small Business,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,7200,4,0,1594.31,Credit Card
+ORD-00769,22-12-2025,23-12-2025,CUST-009,Arjun Das,Small Business,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,1110.2,Debit Card
+ORD-00770,15-04-2025,19-04-2025,CUST-010,Aadhya Iyer,Corporate,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,1980,1,0.1,246.15,Debit Card
+ORD-00771,09-12-2025,14-12-2025,CUST-004,Ananya Patel,Corporate,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,49300,4,0.15,2433.16,Net Banking
+ORD-00772,01-05-2025,04-05-2025,CUST-004,Ananya Patel,Consumer,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,47.06,Debit Card
+ORD-00773,10-04-2025,15-04-2025,CUST-008,Myra Singh,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,8800,4,0,1039.04,Net Banking
+ORD-00774,22-03-2025,26-03-2025,CUST-003,Ishaan Kumar,Corporate,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,29000,2,0,4197.85,UPI
+ORD-00775,30-12-2025,04-01-2026,CUST-005,Vihaan Rao,Small Business,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,11000,5,0,1232.01,Debit Card
+ORD-00776,20-10-2025,23-10-2025,CUST-003,Ishaan Kumar,Small Business,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,60.01,Cash on Delivery
+ORD-00777,09-02-2025,15-02-2025,CUST-005,Vihaan Rao,Small Business,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1350,3,0,252.75,Cash on Delivery
+ORD-00778,31-01-2025,03-02-2025,CUST-005,Unknown,Small Business,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,17670,3,0.05,3616.69,Credit Card
+ORD-00779,10-04-2025,15-04-2025,CUST-005,Vihaan Rao,Small Business,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,25.64,Credit Card
+ORD-00780,21-02-2025,22-02-2025,CUST-001,Aarav Sharma,Small Business,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,11.79,Cash on Delivery
+ORD-00781,17-01-2025,20-01-2025,CUST-009,Arjun Das,Consumer,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,1518.79,Credit Card
+ORD-00782,15-06-2025,18-06-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,9900,5,0.1,1280.32,Credit Card
+ORD-00783,08-11-2025,11-11-2025,CUST-006,Saanvi Gupta,Consumer,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,24.85,Debit Card
+ORD-00784,11-10-2025,14-10-2025,CUST-003,Ishaan Kumar,Small Business,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,16625,5,0.05,1844.76,Credit Card
+ORD-00785,19-04-2025,24-04-2025,CUST-004,Ananya Patel,Consumer,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1140,1,0.05,86.61,Credit Card
+ORD-00786,31-03-2025,02-04-2025,CUST-006,Saanvi Gupta,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,1024,4,0.2,136.59,UPI
+ORD-00787,04-08-2025,05-08-2025,CUST-011,Reyansh Mehta,Consumer,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,14400,3,0,2006.77,Debit Card
+ORD-00788,12-08-2025,17-08-2025,CUST-009,Arjun Das,Consumer,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,2200,1,0,463.88,Credit Card
+ORD-00789,30-05-2025,31-05-2025,CUST-001,Aarav Sharma,Corporate,Uttar Pradesh,Lucknow,North,P-008,Office Supplies,Stationery,Notebook Pack,288,2,0.2,25.53,Credit Card
+ORD-00790,30-09-2025,05-10-2025,CUST-011,Reyansh Mehta,Consumer,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,137.23,Net Banking
+ORD-00791,24-03-2025,27-03-2025,CUST-008,Myra Singh,Consumer,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,58000,4,0,3730.41,UPI
+ORD-00792,14-08-2025,17-08-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,31000,5,0,2769.37,Debit Card
+ORD-00793,26-06-2025,01-07-2025,CUST-001,Aarav Sharma,Corporate,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,21600,5,0.1,2549.32,Cash on Delivery
+ORD-00794,07-12-2025,09-12-2025,CUST-005,Vihaan Rao,Small Business,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,1755,3,0.1,385.03,Debit Card
+ORD-00795,10-04-2025,14-04-2025,CUST-002,Diya Reddy,Corporate,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,22320,4,0.1,1738.04,Net Banking
+ORD-00796,26-05-2025,30-05-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,7.47,UPI
+ORD-00797,30-01-2025,04-02-2025,CUST-006,Saanvi Gupta,Corporate,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,11160,2,0.1,1079.43,Cash on Delivery
+ORD-00798,02-08-2025,05-08-2025,CUST-012,Kiara Joshi,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1912.5,5,0.15,174.57,Net Banking
+ORD-00799,07-09-2025,10-09-2025,CUST-005,Vihaan Rao,Small Business,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,377.45,Cash on Delivery
+ORD-00800,08-03-2025,14-03-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,2090,1,0.05,441.05,Net Banking
+ORD-00801,18-03-2025,21-03-2025,CUST-007,Aditya Nair,Small Business,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,5890,1,0.05,1210.13,Net Banking
+ORD-00802,06-08-2025,09-08-2025,CUST-001,Aarav Sharma,Consumer,Uttar Pradesh,Lucknow,North,P-005,Furniture,Chairs,Office Chair,12960,3,0.1,1794.97,Net Banking
+ORD-00803,10-12-2025,14-12-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-007,Furniture,Storage,Bookshelf,10500,3,0,1021.38,Debit Card
+ORD-00804,21-07-2025,24-07-2025,CUST-012,Kiara Joshi,Corporate,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,14000,4,0,2561.73,Net Banking
+ORD-00805,27-05-2025,02-06-2025,CUST-012,Kiara Joshi,Small Business,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,4560,1,0.05,911.38,Cash on Delivery
+ORD-00806,20-04-2025,21-04-2025,CUST-003,Ishaan Kumar,Small Business,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,648,4,0.1,65.73,Cash on Delivery
+ORD-00807,04-01-2025,09-01-2025,CUST-011,Reyansh Mehta,Corporate,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,146.76,Debit Card
+ORD-00808,06-06-2025,08-06-2025,CUST-008,Myra Singh,Consumer,Gujarat,Ahmedabad,West,P-004,Electronics,Audio,Bluetooth Headphones,4400,2,0,341.35,Net Banking
+ORD-00809,11-10-2025,12-10-2025,CUST-006,Saanvi Gupta,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,423.61,UPI
+ORD-00810,13-12-2025,17-12-2025,CUST-011,Reyansh Mehta,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3240,3,0.1,128.47,Credit Card
+ORD-00811,20-11-2025,22-11-2025,CUST-010,Aadhya Iyer,Small Business,Karnataka,Bengaluru,South,P-007,Furniture,Storage,Bookshelf,5950,2,0.15,951.66,UPI
+ORD-00812,28-03-2025,30-03-2025,CUST-008,Myra Singh,Corporate,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,722.8,Credit Card
+ORD-00813,02-08-2025,07-08-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,324,3,0.1,25.72,Net Banking
+ORD-00814,13-05-2025,17-05-2025,CUST-004,Ananya Patel,Corporate,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,4320,1,0.1,671.9,Credit Card
+ORD-00815,05-11-2025,10-11-2025,CUST-009,Arjun Das,Corporate,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,46.08,Cash on Delivery
+ORD-00816,13-04-2025,16-04-2025,CUST-004,Ananya Patel,Consumer,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,43500,3,0,8195.34,Debit Card
+ORD-00817,04-07-2025,08-07-2025,CUST-001,Aarav Sharma,Corporate,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,61625,5,0.15,7842.75,Credit Card
+ORD-00818,17-11-2025,18-11-2025,CUST-011,Reyansh Mehta,Corporate,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,52200,4,0.1,11008.3,UPI
+ORD-00819,21-03-2025,26-03-2025,CUST-003,Ishaan Kumar,Small Business,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,114,1,0.05,13.68,Cash on Delivery
+ORD-00820,25-10-2025,28-10-2025,CUST-011,Reyansh Mehta,Consumer,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,7920,4,0.1,1735.11,Debit Card
+ORD-00821,28-02-2025,05-03-2025,CUST-012,Kiara Joshi,Consumer,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,8160,2,0.15,998.59,Credit Card
+ORD-00822,27-06-2025,29-06-2025,CUST-011,Reyansh Mehta,Small Business,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,58000,4,0,11689.51,Net Banking
+ORD-00823,02-04-2025,05-04-2025,CUST-008,Myra Singh,Small Business,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,157.13,Net Banking
+ORD-00824,10-03-2025,13-03-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,900,5,0,152.14,Cash on Delivery
+ORD-00825,20-10-2025,21-10-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,8925,3,0.15,1415.67,Net Banking
+ORD-00826,28-09-2025,02-10-2025,CUST-007,Aditya Nair,Small Business,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,23200,2,0.2,1520.93,Credit Card
+ORD-00827,30-03-2025,31-03-2025,CUST-006,Saanvi Gupta,Small Business,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,54.07,UPI
+ORD-00828,30-03-2025,01-04-2025,CUST-001,Aarav Sharma,Consumer,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,12400,2,0,1538.71,Credit Card
+ORD-00829,15-08-2025,19-08-2025,CUST-007,Aditya Nair,Small Business,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,294.86,Cash on Delivery
+ORD-00830,31-05-2025,01-06-2025,CUST-012,Kiara Joshi,Consumer,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,10500,3,0,2229.95,Cash on Delivery
+ORD-00831,23-03-2025,27-03-2025,CUST-002,Diya Reddy,Consumer,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,900,2,0,100.3,Credit Card
+ORD-00832,11-03-2025,13-03-2025,CUST-008,Myra Singh,Corporate,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,900,5,0,46.24,Cash on Delivery
+ORD-00833,10-05-2025,14-05-2025,CUST-004,Ananya Patel,Small Business,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,360,3,0,30.12,Debit Card
+ORD-00834,13-08-2025,16-08-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-005,Furniture,Chairs,Office Chair,8640,2,0.1,1627.54,UPI
+ORD-00835,10-06-2025,14-06-2025,CUST-012,Kiara Joshi,Small Business,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,410.38,Debit Card
+ORD-00836,14-07-2025,15-07-2025,CUST-003,Ishaan Kumar,Consumer,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,26100,2,0.1,1941.66,Credit Card
+ORD-00837,27-06-2025,30-06-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,13300,4,0.05,3011.05,Cash on Delivery
+ORD-00838,18-08-2025,20-08-2025,CUST-007,Aditya Nair,Corporate,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1620,4,0.1,197.6,Credit Card
+ORD-00839,10-01-2025,11-01-2025,CUST-009,Arjun Das,Small Business,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,153,1,0.15,5.63,Debit Card
+ORD-00840,14-03-2025,17-03-2025,CUST-004,Ananya Patel,Small Business,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,900,5,0,204.21,Net Banking
+ORD-00841,25-02-2025,27-02-2025,CUST-002,Diya Reddy,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,27550,2,0.05,2525.15,Cash on Delivery
+ORD-00842,31-10-2025,06-11-2025,CUST-008,Myra Singh,Small Business,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,11600,1,0.2,755.21,Debit Card
+ORD-00843,13-02-2025,17-02-2025,CUST-006,Saanvi Gupta,Small Business,Uttar Pradesh,Lucknow,North,P-007,Furniture,Storage,Bookshelf,17500,5,0,2797.44,Debit Card
+ORD-00844,21-01-2025,25-01-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,180,1,0,19.87,UPI
+ORD-00845,07-07-2025,13-07-2025,CUST-003,Ishaan Kumar,Consumer,Tamil Nadu,Chennai,South,P-012,Electronics,Accessories,USB-C Hub,6840,4,0.05,668.6,Debit Card
+ORD-00846,06-05-2025,08-05-2025,CUST-005,Vihaan Rao,Corporate,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,1377.27,Credit Card
+ORD-00847,24-02-2025,25-02-2025,CUST-005,Vihaan Rao,Corporate,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,11160,2,0.1,780,Debit Card
+ORD-00848,19-01-2025,25-01-2025,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,29450,5,0.05,5868.95,Debit Card
+ORD-00849,17-04-2025,22-04-2025,CUST-009,Arjun Das,Corporate,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,4590,3,0.15,441.71,Credit Card
+ORD-00850,22-07-2025,23-07-2025,CUST-002,Diya Reddy,Small Business,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,1299.79,Cash on Delivery
+ORD-00851,18-04-2025,23-04-2025,CUST-003,Ishaan Kumar,Consumer,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,3150,1,0.1,630.3,Debit Card
+ORD-00852,16-04-2025,20-04-2025,CUST-011,Reyansh Mehta,Corporate,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3060,3,0.15,189.26,Net Banking
+ORD-00853,08-12-2025,09-12-2025,CUST-010,Aadhya Iyer,Small Business,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,256,1,0.2,35.92,Net Banking
+ORD-00854,04-07-2025,09-07-2025,CUST-012,Kiara Joshi,Consumer,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,354.46,Debit Card
+ORD-00855,16-01-2025,20-01-2025,CUST-010,Aadhya Iyer,Corporate,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,10500,3,0,2450.06,Cash on Delivery
+ORD-00856,05-03-2025,09-03-2025,CUST-003,Ishaan Kumar,Small Business,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,4180,2,0.05,908.74,Debit Card
+ORD-00857,15-01-2025,21-01-2025,CUST-007,Aditya Nair,Consumer,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,1105,2,0.15,167.73,Debit Card
+ORD-00858,06-12-2025,08-12-2025,CUST-007,Aditya Nair,Small Business,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,3740,2,0.15,772.99,Debit Card
+ORD-00859,12-04-2025,13-04-2025,CUST-008,Myra Singh,Corporate,Uttar Pradesh,Lucknow,North,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,260.62,Credit Card
+ORD-00860,02-01-2025,05-01-2025,CUST-002,Diya Reddy,Consumer,Maharashtra,Mumbai,West,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,147.47,Credit Card
+ORD-00861,09-12-2025,13-12-2025,CUST-012,Kiara Joshi,Consumer,Delhi,New Delhi,North,P-012,Electronics,Accessories,USB-C Hub,1710,1,0.05,294.58,Net Banking
+ORD-00862,30-09-2025,02-10-2025,CUST-007,Aditya Nair,Small Business,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,4800,1,0,927.78,Net Banking
+ORD-00863,18-01-2025,23-01-2025,CUST-009,Arjun Das,Corporate,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,39.79,UPI
+ORD-00864,12-07-2025,15-07-2025,CUST-001,Aarav Sharma,Consumer,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,13300,4,0.05,573.78,Net Banking
+ORD-00865,13-11-2025,15-11-2025,CUST-005,Vihaan Rao,Consumer,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,125.18,Debit Card
+ORD-00866,06-09-2025,11-09-2025,CUST-009,Arjun Das,Consumer,Tamil Nadu,Chennai,South,P-008,Office Supplies,Stationery,Notebook Pack,162,1,0.1,34.19,Cash on Delivery
+ORD-00867,06-05-2025,11-05-2025,CUST-009,Arjun Das,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,22320,4,0.1,1929.81,UPI
+ORD-00868,17-06-2025,20-06-2025,CUST-011,Reyansh Mehta,Corporate,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,14500,1,0,876.06,Cash on Delivery
+ORD-00869,27-01-2025,02-02-2025,CUST-002,Diya Reddy,Small Business,Uttar Pradesh,Lucknow,North,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,472.95,Cash on Delivery
+ORD-00870,13-06-2025,15-06-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-005,Furniture,Chairs,Office Chair,9600,2,0,1042.27,UPI
+ORD-00871,24-07-2025,30-07-2025,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,175.32,Debit Card
+ORD-00872,02-01-2025,05-01-2025,CUST-012,Kiara Joshi,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,252.06,Cash on Delivery
+ORD-00873,28-05-2025,02-06-2025,CUST-003,Ishaan Kumar,Corporate,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,1241.19,UPI
+ORD-00874,26-07-2025,28-07-2025,CUST-009,Arjun Das,Small Business,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,6200,1,0,689.37,Credit Card
+ORD-00875,27-08-2025,28-08-2025,CUST-012,Kiara Joshi,Small Business,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,18600,3,0,1312.93,Cash on Delivery
+ORD-00876,23-01-2025,26-01-2025,CUST-002,Diya Reddy,Corporate,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,10540,2,0.15,1874.49,Cash on Delivery
+ORD-00877,04-06-2025,09-06-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,540,3,0,97.29,Debit Card
+ORD-00878,20-11-2025,26-11-2025,CUST-005,Vihaan Rao,Small Business,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,277.38,Cash on Delivery
+ORD-00879,28-06-2025,01-07-2025,CUST-002,Diya Reddy,Small Business,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,7650,5,0.15,1472.98,Cash on Delivery
+ORD-00880,04-10-2025,10-10-2025,CUST-005,Vihaan Rao,Corporate,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,12960,3,0.1,914.42,Net Banking
+ORD-00881,21-04-2025,27-04-2025,CUST-010,Aadhya Iyer,Small Business,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,8550,5,0.05,704.9,UPI
+ORD-00882,22-07-2025,28-07-2025,CUST-003,Ishaan Kumar,Corporate,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,576,2,0.1,58.42,Debit Card
+ORD-00883,01-09-2025,07-09-2025,CUST-007,Aditya Nair,Corporate,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,1620,4,0.1,377.91,Credit Card
+ORD-00884,03-02-2025,08-02-2025,CUST-004,Ananya Patel,Corporate,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,1070.34,Credit Card
+ORD-00885,19-08-2025,20-08-2025,CUST-002,Diya Reddy,Small Business,Maharashtra,Mumbai,West,P-001,Electronics,Accessories,Wireless Mouse,3250,5,0,282.06,Credit Card
+ORD-00886,02-04-2025,08-04-2025,CUST-005,Vihaan Rao,Consumer,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,11160,2,0.1,1160.7,Credit Card
+ORD-00887,02-12-2025,03-12-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,131.23,Net Banking
+ORD-00888,16-01-2025,19-01-2025,CUST-011,Reyansh Mehta,Consumer,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,76.7,Cash on Delivery
+ORD-00889,06-05-2025,10-05-2025,CUST-010,Aadhya Iyer,Corporate,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,22320,4,0.1,1882.72,UPI
+ORD-00890,11-10-2025,13-10-2025,CUST-005,Vihaan Rao,Consumer,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,3471.31,Credit Card
+ORD-00891,16-01-2025,20-01-2025,CUST-011,Reyansh Mehta,Corporate,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,21600,5,0.1,2043.89,UPI
+ORD-00892,01-10-2025,02-10-2025,CUST-009,Arjun Das,Corporate,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,480,4,0,111.67,Net Banking
+ORD-00893,26-08-2025,31-08-2025,CUST-007,Aditya Nair,Consumer,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,720,5,0.2,100.17,Debit Card
+ORD-00894,26-10-2025,29-10-2025,CUST-008,Myra Singh,Small Business,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,19200,4,0,1505.99,Cash on Delivery
+ORD-00895,14-12-2025,16-12-2025,CUST-006,Saanvi Gupta,Consumer,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1147.5,3,0.15,221.63,Credit Card
+ORD-00896,30-12-2025,04-01-2026,CUST-008,Myra Singh,Corporate,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,1080,1,0.1,178.25,Net Banking
+ORD-00897,21-09-2025,22-09-2025,CUST-004,Ananya Patel,Small Business,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,3740,2,0.15,266.75,Net Banking
+ORD-00898,10-03-2025,12-03-2025,CUST-011,Reyansh Mehta,Consumer,Rajasthan,Jaipur,North,P-010,Office Supplies,Paper,A4 Paper Ream,544,2,0.15,24.32,UPI
+ORD-00899,06-12-2025,08-12-2025,CUST-005,Vihaan Rao,Consumer,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,17670,3,0.05,4208.54,Debit Card
+ORD-00900,31-05-2025,02-06-2025,CUST-002,Diya Reddy,Consumer,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,12400,2,0,2325.84,UPI
+ORD-00901,15-03-2025,19-03-2025,CUST-007,Aditya Nair,Corporate,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,240,2,0,38.53,Net Banking
+ORD-00902,01-03-2025,06-03-2025,CUST-007,Aditya Nair,Consumer,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,8160,2,0.15,661.2,Net Banking
+ORD-00903,10-03-2025,15-03-2025,CUST-009,Arjun Das,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,8360,4,0.05,407.6,Cash on Delivery
+ORD-00904,09-05-2025,15-05-2025,CUST-006,Saanvi Gupta,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2280,2,0.05,455.06,UPI
+ORD-00905,24-08-2025,30-08-2025,CUST-012,Kiara Joshi,Consumer,Karnataka,Bengaluru,South,P-012,Electronics,Accessories,USB-C Hub,7650,5,0.15,1629.97,Net Banking
+ORD-00906,11-06-2025,16-06-2025,CUST-001,Aarav Sharma,Consumer,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,18240,4,0.05,3444.34,UPI
+ORD-00907,16-03-2025,17-03-2025,CUST-007,Aditya Nair,Corporate,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,1600,5,0,121.33,Cash on Delivery
+ORD-00908,27-09-2025,29-09-2025,CUST-002,Diya Reddy,Corporate,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,1600,5,0,344.53,Credit Card
+ORD-00909,12-06-2025,13-06-2025,CUST-009,Arjun Das,Small Business,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,3150,1,0.1,581.18,UPI
+ORD-00910,13-07-2025,15-07-2025,CUST-012,Kiara Joshi,Consumer,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,1620,1,0.1,118.88,UPI
+ORD-00911,10-02-2025,11-02-2025,CUST-008,Myra Singh,Consumer,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,108,1,0.1,4.97,Cash on Delivery
+ORD-00912,21-02-2025,27-02-2025,CUST-002,Diya Reddy,Corporate,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,169.45,UPI
+ORD-00913,17-03-2025,23-03-2025,CUST-008,Myra Singh,Consumer,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,7200,4,0,661.82,Debit Card
+ORD-00914,31-12-2025,05-01-2026,CUST-007,Aditya Nair,Small Business,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,3500,1,0,420.26,Credit Card
+ORD-00915,30-11-2025,05-12-2025,CUST-001,Aarav Sharma,Corporate,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,297.95,Net Banking
+ORD-00916,31-08-2025,06-09-2025,CUST-007,Aditya Nair,Corporate,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,4400,2,0,977.18,Credit Card
+ORD-00917,22-04-2025,24-04-2025,CUST-011,Reyansh Mehta,Corporate,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,151.63,Debit Card
+ORD-00918,17-08-2025,20-08-2025,CUST-008,Myra Singh,Corporate,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,5700,5,0.05,434.33,Debit Card
+ORD-00919,04-08-2025,07-08-2025,CUST-011,Reyansh Mehta,Small Business,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,288,1,0.1,37.04,Credit Card
+ORD-00920,25-12-2025,29-12-2025,CUST-005,Vihaan Rao,Corporate,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,1200,1,0,94.94,Debit Card
+ORD-00921,02-04-2025,04-04-2025,CUST-008,Myra Singh,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,16740,3,0.1,1529.03,Cash on Delivery
+ORD-00922,14-03-2025,15-03-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-004,Electronics,Audio,Bluetooth Headphones,9350,5,0.15,898.79,Cash on Delivery
+ORD-00923,07-05-2025,10-05-2025,CUST-010,Aadhya Iyer,Consumer,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,14875,5,0.15,1295.24,Net Banking
+ORD-00924,01-01-2025,02-01-2025,CUST-006,Saanvi Gupta,Corporate,Uttar Pradesh,Lucknow,North,P-005,Furniture,Chairs,Office Chair,21600,5,0.1,3341.23,Debit Card
+ORD-00925,16-04-2025,17-04-2025,CUST-001,Aarav Sharma,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,15750,5,0.1,2664.65,Debit Card
+ORD-00926,24-01-2025,26-01-2025,CUST-011,Reyansh Mehta,Consumer,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,4400,2,0,802.64,Cash on Delivery
+ORD-00927,02-05-2025,05-05-2025,CUST-011,Reyansh Mehta,Consumer,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,8800,4,0,2075.81,Credit Card
+ORD-00928,05-03-2025,11-03-2025,CUST-008,Myra Singh,Small Business,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,1094.72,UPI
+ORD-00929,17-11-2025,18-11-2025,CUST-009,Arjun Das,Corporate,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,14500,1,0,2178.58,Cash on Delivery
+ORD-00930,16-02-2025,17-02-2025,CUST-011,Reyansh Mehta,Small Business,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,9900,5,0.1,2030.87,Net Banking
+ORD-00931,21-05-2025,25-05-2025,CUST-006,Saanvi Gupta,Corporate,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,38.52,Cash on Delivery
+ORD-00932,18-04-2025,22-04-2025,CUST-003,Ishaan Kumar,Corporate,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,9450,3,0.1,1137.27,Net Banking
+ORD-00933,04-01-2025,10-01-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,486,3,0.1,105.97,Debit Card
+ORD-00934,23-06-2025,29-06-2025,CUST-003,Ishaan Kumar,Corporate,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,10500,3,0,2409.3,Cash on Delivery
+ORD-00935,23-07-2025,24-07-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,3150,1,0.1,380.62,Net Banking
+ORD-00936,17-09-2025,22-09-2025,CUST-008,Myra Singh,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,187.7,Credit Card
+ORD-00937,02-11-2025,08-11-2025,CUST-002,Diya Reddy,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,24800,4,0,3436.83,Credit Card
+ORD-00938,13-08-2025,19-08-2025,CUST-007,Aditya Nair,Corporate,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,162,1,0.1,29.48,Net Banking
+ORD-00939,21-04-2025,23-04-2025,CUST-001,Aarav Sharma,Consumer,Gujarat,Ahmedabad,West,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,261.59,UPI
+ORD-00940,02-09-2025,06-09-2025,CUST-011,Reyansh Mehta,Consumer,Delhi,New Delhi,North,P-002,Electronics,Accessories,Bluetooth Keyboard,2160,2,0.1,96.38,Debit Card
+ORD-00941,18-10-2025,22-10-2025,CUST-003,Ishaan Kumar,Small Business,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,18240,4,0.05,3046.86,Credit Card
+ORD-00942,30-01-2025,05-02-2025,CUST-010,Aadhya Iyer,Consumer,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,10500,3,0,2380.1,Debit Card
+ORD-00943,12-05-2025,15-05-2025,CUST-009,Arjun Das,Small Business,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,360,2,0,83.65,Net Banking
+ORD-00944,30-09-2025,05-10-2025,CUST-002,Diya Reddy,Consumer,Uttar Pradesh,Lucknow,North,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,560.42,UPI
+ORD-00945,12-09-2025,18-09-2025,CUST-001,Aarav Sharma,Small Business,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,24650,2,0.15,3917.72,Cash on Delivery
+ORD-00946,14-11-2025,19-11-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,324,2,0.1,44.77,Cash on Delivery
+ORD-00947,30-07-2025,01-08-2025,CUST-007,Aditya Nair,Corporate,Rajasthan,Jaipur,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4560,4,0.05,985.03,Credit Card
+ORD-00948,02-08-2025,08-08-2025,CUST-011,Reyansh Mehta,Corporate,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,43500,3,0,2782.6,UPI
+ORD-00949,22-11-2025,24-11-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,150.61,Cash on Delivery
+ORD-00950,17-04-2025,19-04-2025,CUST-002,Diya Reddy,Corporate,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,96,1,0.2,18.32,UPI
+ORD-00951,05-02-2025,11-02-2025,CUST-005,Vihaan Rao,Consumer,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,272,1,0.15,36.66,Debit Card
+ORD-00952,03-11-2025,08-11-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,405,1,0.1,76.73,Debit Card
+ORD-00953,08-09-2025,12-09-2025,CUST-004,Ananya Patel,Consumer,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,387.45,Cash on Delivery
+ORD-00954,06-02-2025,11-02-2025,CUST-002,Diya Reddy,Small Business,Rajasthan,Jaipur,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4800,4,0,305.82,Cash on Delivery
+ORD-00955,18-11-2025,23-11-2025,CUST-012,Kiara Joshi,Consumer,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,296.02,Credit Card
+ORD-00956,20-11-2025,21-11-2025,CUST-002,Diya Reddy,Corporate,West Bengal,Kolkata,East,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,438.93,Cash on Delivery
+ORD-00957,01-09-2025,02-09-2025,CUST-011,Reyansh Mehta,Consumer,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,855,5,0.05,159.38,Net Banking
+ORD-00958,24-11-2025,27-11-2025,CUST-011,Reyansh Mehta,Small Business,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,110.88,Cash on Delivery
+ORD-00959,20-12-2025,22-12-2025,CUST-005,Vihaan Rao,Consumer,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,1710,1,0.05,332.48,Net Banking
+ORD-00960,11-08-2025,13-08-2025,CUST-003,Ishaan Kumar,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,1140,1,0.05,103.1,UPI
+ORD-00961,29-11-2025,02-12-2025,CUST-009,Arjun Das,Small Business,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,2080,4,0.2,237.12,Debit Card
+ORD-00962,13-08-2025,17-08-2025,CUST-012,Kiara Joshi,Consumer,Kerala,Kochi,South,P-005,Furniture,Chairs,Office Chair,8640,2,0.1,1687.08,Cash on Delivery
+ORD-00963,12-07-2025,14-07-2025,CUST-011,Reyansh Mehta,Small Business,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,29000,2,0,5555.39,Debit Card
+ORD-00964,01-02-2025,04-02-2025,CUST-005,Vihaan Rao,Consumer,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,480,5,0.2,54.24,Cash on Delivery
+ORD-00965,27-09-2025,02-10-2025,CUST-007,Aditya Nair,Small Business,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,61625,5,0.15,11699.8,Debit Card
+ORD-00966,10-09-2025,13-09-2025,CUST-010,Aadhya Iyer,Consumer,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,320,1,0,65.4,Net Banking
+ORD-00967,28-11-2025,02-12-2025,CUST-008,Myra Singh,Small Business,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,13300,4,0.05,1666.31,Net Banking
+ORD-00968,25-07-2025,29-07-2025,CUST-009,Arjun Das,Small Business,Uttar Pradesh,Lucknow,North,P-010,Office Supplies,Paper,A4 Paper Ream,864,3,0.1,152.11,Cash on Delivery
+ORD-00969,03-10-2025,08-10-2025,CUST-005,Vihaan Rao,Corporate,Maharashtra,Mumbai,West,P-001,Electronics,Accessories,Wireless Mouse,1950,3,0,362.31,Net Banking
+ORD-00970,17-10-2025,19-10-2025,CUST-006,Saanvi Gupta,Consumer,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,7000,2,0,841.03,Debit Card
+ORD-00971,05-11-2025,08-11-2025,CUST-007,Aditya Nair,Corporate,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,480,4,0,59.16,UPI
+ORD-00972,01-04-2025,04-04-2025,CUST-006,Saanvi Gupta,Small Business,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,49.48,Credit Card
+ORD-00973,27-08-2025,31-08-2025,CUST-010,Aadhya Iyer,Small Business,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,6600,3,0,1483.67,Debit Card
+ORD-00974,14-03-2025,16-03-2025,CUST-011,Reyansh Mehta,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,12400,2,0,1291.42,Debit Card
+ORD-00975,21-11-2025,26-11-2025,CUST-002,Diya Reddy,Small Business,Karnataka,Bengaluru,South,P-006,Furniture,Tables,Study Table,31000,5,0,2170.65,Net Banking
+ORD-00976,12-11-2025,13-11-2025,CUST-009,Arjun Das,Corporate,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,1800,1,0,105.6,Cash on Delivery
+ORD-00977,07-07-2025,10-07-2025,CUST-011,Reyansh Mehta,Corporate,Gujarat,Ahmedabad,West,P-007,Furniture,Storage,Bookshelf,10500,3,0,1788.44,UPI
+ORD-00978,26-09-2025,02-10-2025,CUST-004,Ananya Patel,Corporate,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,154.98,Net Banking
+ORD-00979,13-03-2025,17-03-2025,CUST-002,Diya Reddy,Corporate,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4800,4,0,354.66,UPI
+ORD-00980,24-06-2025,28-06-2025,CUST-001,Aarav Sharma,Small Business,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4800,4,0,924,Credit Card
+ORD-00981,23-03-2025,26-03-2025,CUST-003,Ishaan Kumar,Corporate,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,7040,4,0.2,834.24,UPI
+ORD-00982,27-02-2025,04-03-2025,CUST-005,Vihaan Rao,Small Business,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,11000,5,0,2676.25,Debit Card
+ORD-00983,06-11-2025,10-11-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,2975,1,0.15,151.19,Cash on Delivery
+ORD-00984,23-01-2025,25-01-2025,CUST-006,Saanvi Gupta,Small Business,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,17500,5,0,1359.3,Net Banking
+ORD-00985,18-11-2025,22-11-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,22320,4,0.1,2085.74,UPI
+ORD-00986,08-02-2025,12-02-2025,CUST-009,Arjun Das,Corporate,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,5400,3,0,555.27,Debit Card
+ORD-00987,11-10-2025,16-10-2025,CUST-008,Myra Singh,Small Business,Kerala,Kochi,South,P-010,Office Supplies,Paper,A4 Paper Ream,1600,5,0,229.04,UPI
+ORD-00988,21-04-2025,23-04-2025,CUST-002,Diya Reddy,Small Business,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,360,3,0,77,Cash on Delivery
+ORD-00989,17-01-2025,18-01-2025,CUST-008,Myra Singh,Corporate,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,251.75,Credit Card
+ORD-00990,21-07-2025,22-07-2025,CUST-002,Diya Reddy,Small Business,Tamil Nadu,Chennai,South,P-004,Electronics,Audio,Bluetooth Headphones,4180,2,0.05,725.74,Cash on Delivery
+ORD-00991,05-08-2025,10-08-2025,CUST-003,Ishaan Kumar,Corporate,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,102,1,0.15,3.57,Credit Card
+ORD-00992,01-09-2025,05-09-2025,CUST-003,Ishaan Kumar,Consumer,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,122.16,Debit Card
+ORD-00993,17-01-2025,21-01-2025,CUST-007,Aditya Nair,Consumer,Kerala,Kochi,South,P-006,Furniture,Tables,Study Table,16740,3,0.1,2414.08,UPI
+ORD-00994,23-04-2025,29-04-2025,CUST-006,Saanvi Gupta,Consumer,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,120,1,0,17.94,Credit Card
+ORD-00995,29-03-2025,30-03-2025,CUST-012,Kiara Joshi,Corporate,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,480,4,0,83.6,Net Banking
+ORD-00996,18-01-2025,23-01-2025,CUST-004,Ananya Patel,Small Business,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,11520,3,0.2,2462.96,Credit Card
+ORD-00997,06-05-2025,12-05-2025,CUST-009,Arjun Das,Consumer,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,288,1,0.1,38.93,Debit Card
+ORD-00998,03-05-2025,07-05-2025,CUST-004,Ananya Patel,Corporate,Gujarat,Ahmedabad,West,P-010,Office Supplies,Paper,A4 Paper Ream,1216,4,0.05,62.07,Credit Card
+ORD-00999,26-06-2025,30-06-2025,CUST-007,Aditya Nair,Corporate,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,1620,1,0.1,368.83,Cash on Delivery
+ORD-01000,18-05-2025,23-05-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,8925,3,0.15,1782.75,Cash on Delivery
+ORD-01001,13-02-2025,17-02-2025,CUST-007,Aditya Nair,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,18600,3,0,1156.77,Debit Card
+ORD-01002,08-11-2025,11-11-2025,CUST-008,Myra Singh,Small Business,Rajasthan,Jaipur,North,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,109.86,Net Banking
+ORD-01003,17-08-2025,21-08-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,52.83,Cash on Delivery
+ORD-01004,13-12-2025,16-12-2025,CUST-007,Aditya Nair,Corporate,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,510,5,0.15,27.58,Cash on Delivery
+ORD-01005,14-11-2025,19-11-2025,CUST-002,Diya Reddy,Consumer,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,105.64,UPI
+ORD-01006,16-06-2025,18-06-2025,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,4800,1,0,1194.33,Cash on Delivery
+ORD-01007,14-04-2025,19-04-2025,CUST-006,Saanvi Gupta,Small Business,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,855,2,0.05,113.86,UPI
+ORD-01008,30-12-2025,04-01-2026,CUST-010,Aadhya Iyer,Corporate,Kerala,Kochi,South,P-010,Office Supplies,Paper,A4 Paper Ream,912,3,0.05,110.4,UPI
+ORD-01009,03-07-2025,08-07-2025,CUST-004,Ananya Patel,Small Business,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,5940,3,0.1,1216.59,Credit Card
+ORD-01010,14-01-2025,20-01-2025,CUST-004,Ananya Patel,Consumer,Maharashtra,Mumbai,West,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,115.03,Cash on Delivery
+ORD-01011,28-05-2025,30-05-2025,CUST-009,Arjun Das,Small Business,Kerala,Kochi,South,P-008,Office Supplies,Stationery,Notebook Pack,171,1,0.05,18.64,Cash on Delivery
+ORD-01012,24-03-2025,25-03-2025,CUST-004,Ananya Patel,Consumer,Uttar Pradesh,Lucknow,North,P-006,Furniture,Tables,Study Table,12400,2,0,2898.09,UPI
+ORD-01013,08-03-2025,09-03-2025,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2925,5,0.1,468.49,Credit Card
+ORD-01014,09-11-2025,10-11-2025,CUST-011,Reyansh Mehta,Corporate,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,650,1,0,106.95,UPI
+ORD-01015,20-10-2025,24-10-2025,CUST-012,Kiara Joshi,Consumer,Gujarat,Ahmedabad,West,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,431.01,Net Banking
+ORD-01016,12-02-2025,13-02-2025,CUST-009,Arjun Das,Small Business,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,537.01,Credit Card
+ORD-01017,16-07-2025,17-07-2025,CUST-006,Saanvi Gupta,Small Business,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,417.49,UPI
+ORD-01018,01-11-2025,06-11-2025,CUST-007,Aditya Nair,Consumer,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1080,3,0.2,233.23,UPI
+ORD-01019,08-08-2025,12-08-2025,CUST-001,Aarav Sharma,Consumer,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,4560,1,0.05,431.99,Cash on Delivery
+ORD-01020,06-10-2025,09-10-2025,CUST-007,Aditya Nair,Corporate,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,9600,2,0,2137.25,UPI
+ORD-01021,14-05-2025,15-05-2025,CUST-003,Ishaan Kumar,Consumer,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,164.48,Credit Card
+ORD-01022,02-01-2025,08-01-2025,CUST-007,Aditya Nair,Consumer,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,43500,3,0,4676.22,Net Banking
+ORD-01023,07-04-2025,09-04-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,240,2,0,57.93,UPI
+ORD-01024,12-06-2025,17-06-2025,CUST-011,Reyansh Mehta,Corporate,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,14500,1,0,1003.05,Net Banking
+ORD-01025,26-08-2025,29-08-2025,CUST-004,Ananya Patel,Small Business,Gujarat,Ahmedabad,West,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,168.25,Net Banking
+ORD-01026,21-09-2025,23-09-2025,CUST-010,Aadhya Iyer,Consumer,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,640,2,0,86.08,UPI
+ORD-01027,16-01-2025,18-01-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,4960,1,0.2,783.02,Debit Card
+ORD-01028,28-07-2025,30-07-2025,CUST-012,Kiara Joshi,Small Business,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,21600,5,0.1,3358.72,Debit Card
+ORD-01029,12-09-2025,16-09-2025,CUST-012,Kiara Joshi,Small Business,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,22800,5,0.05,2757.46,Debit Card
+ORD-01030,28-12-2025,01-01-2026,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,23560,4,0.05,2751.82,Debit Card
+ORD-01031,12-07-2025,15-07-2025,CUST-001,Aarav Sharma,Consumer,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,2925,5,0.1,218.45,Net Banking
+ORD-01032,06-04-2025,11-04-2025,CUST-001,Aarav Sharma,Consumer,Karnataka,Bengaluru,South,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,87.68,UPI
+ORD-01033,27-06-2025,02-07-2025,CUST-011,Reyansh Mehta,Corporate,West Bengal,Kolkata,East,P-003,Electronics,Phones,Smartphone,13775,1,0.05,2756.98,UPI
+ORD-01034,28-12-2025,29-12-2025,CUST-012,Kiara Joshi,Corporate,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,17670,3,0.05,2725.75,UPI
+ORD-01035,05-09-2025,08-09-2025,CUST-004,Ananya Patel,Consumer,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,135.07,Cash on Delivery
+ORD-01036,01-10-2025,04-10-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,1170,2,0.1,98.91,UPI
+ORD-01037,11-09-2025,14-09-2025,CUST-008,Myra Singh,Small Business,Maharashtra,Mumbai,West,P-007,Furniture,Storage,Bookshelf,3325,1,0.05,437.01,Credit Card
+ORD-01038,23-02-2025,27-02-2025,CUST-004,Ananya Patel,Consumer,Telangana,Hyderabad,South,P-007,Furniture,Storage,Bookshelf,10500,3,0,1544.64,Credit Card
+ORD-01039,08-06-2025,11-06-2025,CUST-003,Ishaan Kumar,Small Business,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,29450,5,0.05,6072.58,Credit Card
+ORD-01040,28-01-2025,01-02-2025,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,12960,3,0.1,2626.13,Debit Card
+ORD-01041,06-03-2025,09-03-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,153,1,0.15,9.32,UPI
+ORD-01042,18-12-2025,21-12-2025,CUST-004,Ananya Patel,Consumer,Gujarat,Ahmedabad,West,P-012,Electronics,Accessories,USB-C Hub,6840,4,0.05,1430.57,Credit Card
+ORD-01043,11-05-2025,13-05-2025,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,24800,5,0.2,3724.39,UPI
+ORD-01044,31-03-2025,01-04-2025,CUST-012,Kiara Joshi,Corporate,Uttar Pradesh,Lucknow,North,P-006,Furniture,Tables,Study Table,31000,5,0,1886.72,Net Banking
+ORD-01045,03-11-2025,05-11-2025,CUST-009,Arjun Das,Consumer,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,5270,1,0.15,184.28,UPI
+ORD-01046,22-03-2025,26-03-2025,CUST-010,Aadhya Iyer,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,18600,3,0,1061.65,Net Banking
+ORD-01047,28-08-2025,30-08-2025,CUST-008,Myra Singh,Small Business,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,58000,4,0,11829.15,Credit Card
+ORD-01048,01-02-2025,07-02-2025,CUST-010,Aadhya Iyer,Consumer,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,21600,5,0.1,2936.15,Cash on Delivery
+ORD-01049,22-11-2025,26-11-2025,CUST-004,Ananya Patel,Small Business,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,15360,4,0.2,3095.97,Cash on Delivery
+ORD-01050,18-10-2025,20-10-2025,CUST-008,Myra Singh,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,5400,5,0.1,490.17,Cash on Delivery
+ORD-01051,02-07-2025,08-07-2025,CUST-010,Aadhya Iyer,Small Business,Rajasthan,Jaipur,North,P-003,Electronics,Phones,Smartphone,43500,3,0,8461,UPI
+ORD-01052,06-11-2025,07-11-2025,CUST-001,Aarav Sharma,Consumer,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,14.33,Cash on Delivery
+ORD-01053,25-02-2025,26-02-2025,CUST-001,Aarav Sharma,Corporate,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,915.62,Net Banking
+ORD-01054,08-08-2025,14-08-2025,CUST-011,Reyansh Mehta,Consumer,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,11780,2,0.05,2539.16,UPI
+ORD-01055,09-03-2025,15-03-2025,CUST-008,Myra Singh,Consumer,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,810,5,0.1,93.64,Credit Card
+ORD-01056,16-12-2025,18-12-2025,CUST-006,Saanvi Gupta,Small Business,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,17670,3,0.05,3388.31,Credit Card
+ORD-01057,03-05-2025,06-05-2025,CUST-004,Ananya Patel,Small Business,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,5580,1,0.1,1169.6,Cash on Delivery
+ORD-01058,14-06-2025,17-06-2025,CUST-002,Diya Reddy,Corporate,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,183.01,Net Banking
+ORD-01059,09-09-2025,15-09-2025,CUST-007,Aditya Nair,Corporate,Uttar Pradesh,Lucknow,North,P-006,Furniture,Tables,Study Table,19840,4,0.2,3425.24,Debit Card
+ORD-01060,02-07-2025,05-07-2025,CUST-010,Aadhya Iyer,Small Business,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,3520,2,0.2,428.01,Debit Card
+ORD-01061,22-08-2025,28-08-2025,CUST-007,Aditya Nair,Small Business,Karnataka,Bengaluru,South,P-005,Furniture,Chairs,Office Chair,14400,3,0,3223.32,Credit Card
+ORD-01062,17-03-2025,20-03-2025,CUST-008,Myra Singh,Consumer,Tamil Nadu,Chennai,South,P-006,Furniture,Tables,Study Table,16740,3,0.1,3536.04,UPI
+ORD-01063,14-09-2025,20-09-2025,CUST-004,Ananya Patel,Small Business,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,393.18,Cash on Delivery
+ORD-01064,18-06-2025,22-06-2025,CUST-004,Ananya Patel,Corporate,Kerala,Kochi,South,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,1190.92,Net Banking
+ORD-01065,17-11-2025,21-11-2025,CUST-008,Myra Singh,Corporate,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,29000,2,0,7112.22,Credit Card
+ORD-01066,17-08-2025,23-08-2025,CUST-006,Saanvi Gupta,Consumer,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,2400,2,0,408.54,Net Banking
+ORD-01067,26-02-2025,27-02-2025,CUST-006,Saanvi Gupta,Consumer,Delhi,New Delhi,North,P-010,Office Supplies,Paper,A4 Paper Ream,816,3,0.15,48.73,Credit Card
+ORD-01068,11-07-2025,12-07-2025,CUST-002,Diya Reddy,Consumer,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,585,1,0.1,133.05,Credit Card
+ORD-01069,19-03-2025,22-03-2025,CUST-006,Saanvi Gupta,Corporate,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,153,1,0.15,17.49,Cash on Delivery
+ORD-01070,27-02-2025,28-02-2025,CUST-007,Aditya Nair,Corporate,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,10500,3,0,2368.86,Net Banking
+ORD-01071,12-07-2025,17-07-2025,CUST-002,Diya Reddy,Small Business,Gujarat,Ahmedabad,West,P-005,Furniture,Chairs,Office Chair,16320,4,0.15,710.4,UPI
+ORD-01072,25-05-2025,26-05-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,476.03,Debit Card
+ORD-01073,01-12-2025,05-12-2025,CUST-004,Ananya Patel,Small Business,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,3420,3,0.05,492.07,Credit Card
+ORD-01074,29-07-2025,03-08-2025,CUST-011,Reyansh Mehta,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1080,3,0.2,202.6,Cash on Delivery
+ORD-01075,25-02-2025,27-02-2025,CUST-011,Reyansh Mehta,Corporate,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,55100,4,0.05,9876.26,Net Banking
+ORD-01076,14-04-2025,20-04-2025,CUST-002,Diya Reddy,Small Business,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,6600,3,0,1210.83,Net Banking
+ORD-01077,22-09-2025,27-09-2025,CUST-009,Arjun Das,Consumer,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,16740,3,0.1,1339.09,Net Banking
+ORD-01078,08-04-2025,09-04-2025,CUST-004,Ananya Patel,Small Business,Uttar Pradesh,Lucknow,North,P-009,Office Supplies,Stationery,Pen Set,306,3,0.15,23.69,Net Banking
+ORD-01079,13-11-2025,18-11-2025,CUST-008,Myra Singh,Small Business,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,4860,3,0.1,1134.1,Debit Card
+ORD-01080,17-01-2025,23-01-2025,CUST-007,Aditya Nair,Corporate,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,4560,4,0.05,418.89,Credit Card
+ORD-01081,19-06-2025,25-06-2025,CUST-009,Arjun Das,Small Business,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,1440,5,0.1,330.92,Cash on Delivery
+ORD-01082,29-08-2025,01-09-2025,CUST-011,Reyansh Mehta,Corporate,Telangana,Hyderabad,South,P-004,Electronics,Audio,Bluetooth Headphones,1760,1,0.2,127.07,Net Banking
+ORD-01083,28-02-2025,02-03-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-011,Office Supplies,Accessories,Desk Organizer,2250,5,0,311.39,Debit Card
+ORD-01084,03-08-2025,08-08-2025,CUST-003,Ishaan Kumar,Corporate,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,24000,5,0,3980.45,Cash on Delivery
+ORD-01085,15-01-2025,21-01-2025,CUST-012,Kiara Joshi,Small Business,Karnataka,Bengaluru,South,P-010,Office Supplies,Paper,A4 Paper Ream,1600,5,0,268.4,Debit Card
+ORD-01086,24-02-2025,01-03-2025,CUST-010,Aadhya Iyer,Consumer,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,272,1,0.15,15.61,Debit Card
+ORD-01087,26-08-2025,31-08-2025,CUST-008,Myra Singh,Consumer,Rajasthan,Jaipur,North,P-009,Office Supplies,Stationery,Pen Set,240,2,0,58.51,Debit Card
+ORD-01088,22-03-2025,23-03-2025,CUST-005,Vihaan Rao,Consumer,Rajasthan,Jaipur,North,P-001,Electronics,Accessories,Wireless Mouse,1040,2,0.2,83.76,UPI
+ORD-01089,31-01-2025,02-02-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,5600,2,0.2,901.2,UPI
+ORD-01090,04-03-2025,07-03-2025,CUST-007,Aditya Nair,Small Business,West Bengal,Kolkata,East,P-006,Furniture,Tables,Study Table,5580,1,0.1,759.61,Net Banking
+ORD-01091,01-04-2025,02-04-2025,CUST-004,Ananya Patel,Consumer,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,2025,5,0.1,175.7,Cash on Delivery
+ORD-01092,24-07-2025,25-07-2025,CUST-012,Kiara Joshi,Corporate,Telangana,Hyderabad,South,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,579.02,Credit Card
+ORD-01093,29-01-2025,03-02-2025,CUST-002,Diya Reddy,Small Business,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,427.5,1,0.05,91.19,UPI
+ORD-01094,25-03-2025,26-03-2025,CUST-008,Myra Singh,Corporate,Gujarat,Ahmedabad,West,P-011,Office Supplies,Accessories,Desk Organizer,1282.5,3,0.05,84.81,Cash on Delivery
+ORD-01095,09-09-2025,14-09-2025,CUST-008,Myra Singh,Small Business,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,16740,3,0.1,2650.2,Cash on Delivery
+ORD-01096,14-07-2025,20-07-2025,CUST-004,Ananya Patel,Consumer,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,52.54,Net Banking
+ORD-01097,04-10-2025,07-10-2025,CUST-003,Ishaan Kumar,Small Business,Rajasthan,Jaipur,North,P-006,Furniture,Tables,Study Table,24800,5,0.2,4566.85,Net Banking
+ORD-01098,06-03-2025,09-03-2025,CUST-008,Myra Singh,Consumer,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,360,3,0,18.25,Cash on Delivery
+ORD-01099,07-07-2025,12-07-2025,CUST-011,Reyansh Mehta,Consumer,Maharashtra,Mumbai,West,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,98.79,Cash on Delivery
+ORD-01100,08-05-2025,13-05-2025,CUST-012,Kiara Joshi,Consumer,Uttar Pradesh,Lucknow,North,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,247.21,Credit Card
+ORD-01101,11-02-2025,17-02-2025,CUST-007,Aditya Nair,Consumer,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,1300,2,0,255.36,UPI
+ORD-01102,22-03-2025,26-03-2025,CUST-008,Myra Singh,Corporate,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,86.87,Credit Card
+ORD-01103,10-02-2025,12-02-2025,CUST-006,Saanvi Gupta,Consumer,Karnataka,Bengaluru,South,P-007,Furniture,Storage,Bookshelf,17500,5,0,2316.74,Cash on Delivery
+ORD-01104,08-04-2025,12-04-2025,CUST-012,Kiara Joshi,Consumer,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,72500,5,0,3666.63,Debit Card
+ORD-01105,29-11-2025,05-12-2025,CUST-008,Myra Singh,Corporate,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,176.24,Net Banking
+ORD-01106,23-01-2025,27-01-2025,CUST-008,Myra Singh,Corporate,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,540,5,0.1,104.49,Credit Card
+ORD-01107,14-09-2025,16-09-2025,CUST-006,Saanvi Gupta,Small Business,Rajasthan,Jaipur,North,P-002,Electronics,Accessories,Bluetooth Keyboard,4560,4,0.05,215.41,Cash on Delivery
+ORD-01108,04-05-2025,09-05-2025,CUST-008,Myra Singh,Consumer,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,58000,4,0,3735.15,UPI
+ORD-01109,24-04-2025,29-04-2025,CUST-012,Kiara Joshi,Corporate,Karnataka,Bengaluru,South,P-011,Office Supplies,Accessories,Desk Organizer,1440,4,0.2,221.6,Debit Card
+ORD-01110,18-05-2025,19-05-2025,CUST-004,Ananya Patel,Consumer,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,8400,3,0.2,1491.91,Debit Card
+ORD-01111,19-11-2025,21-11-2025,CUST-006,Saanvi Gupta,Small Business,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,1870,1,0.15,146.82,Net Banking
+ORD-01112,24-06-2025,25-06-2025,CUST-010,Aadhya Iyer,Consumer,Rajasthan,Jaipur,North,P-010,Office Supplies,Paper,A4 Paper Ream,272,1,0.15,27.47,Credit Card
+ORD-01113,08-06-2025,12-06-2025,CUST-008,Myra Singh,Small Business,Delhi,New Delhi,North,P-007,Furniture,Storage,Bookshelf,14000,4,0,1919.93,Cash on Delivery
+ORD-01114,16-06-2025,20-06-2025,CUST-008,Myra Singh,Consumer,Karnataka,Bengaluru,South,P-001,Electronics,Accessories,Wireless Mouse,2210,4,0.15,323.23,Cash on Delivery
+ORD-01115,09-05-2025,10-05-2025,CUST-007,Aditya Nair,Corporate,Maharashtra,Mumbai,West,P-003,Electronics,Phones,Smartphone,61625,5,0.15,8571.46,Debit Card
+ORD-01116,22-01-2025,24-01-2025,CUST-008,Myra Singh,Consumer,Uttar Pradesh,Lucknow,North,P-006,Furniture,Tables,Study Table,26350,5,0.15,3129.07,Credit Card
+ORD-01117,14-02-2025,17-02-2025,CUST-009,Arjun Das,Consumer,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,1413.86,Net Banking
+ORD-01118,14-02-2025,17-02-2025,CUST-006,Saanvi Gupta,Corporate,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,5130,3,0.05,389.16,Debit Card
+ORD-01119,27-02-2025,28-02-2025,CUST-008,Myra Singh,Consumer,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,153,1,0.15,13.74,Net Banking
+ORD-01120,03-11-2025,07-11-2025,CUST-001,Aarav Sharma,Corporate,Maharashtra,Mumbai,West,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,93.36,Debit Card
+ORD-01121,19-05-2025,22-05-2025,CUST-011,Reyansh Mehta,Consumer,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,14400,3,0,1941,Credit Card
+ORD-01122,11-04-2025,12-04-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-001,Electronics,Accessories,Wireless Mouse,2340,4,0.1,459.19,Debit Card
+ORD-01123,18-10-2025,21-10-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,360,1,0.2,8.26,Debit Card
+ORD-01124,02-05-2025,04-05-2025,CUST-003,Ishaan Kumar,Small Business,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,912,3,0.05,49.82,UPI
+ORD-01125,05-02-2025,08-02-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-002,Electronics,Accessories,Bluetooth Keyboard,4320,4,0.1,544.72,Net Banking
+ORD-01126,09-04-2025,10-04-2025,CUST-003,Ishaan Kumar,Small Business,Delhi,New Delhi,North,P-001,Electronics,Accessories,Wireless Mouse,2080,4,0.2,223.95,UPI
+ORD-01127,20-11-2025,22-11-2025,CUST-005,Vihaan Rao,Consumer,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,960,3,0,56.44,Debit Card
+ORD-01128,05-09-2025,09-09-2025,CUST-008,Myra Singh,Corporate,Rajasthan,Jaipur,North,P-011,Office Supplies,Accessories,Desk Organizer,810,2,0.1,163.15,Debit Card
+ORD-01129,24-05-2025,25-05-2025,CUST-006,Saanvi Gupta,Small Business,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,576,2,0.1,73.69,Cash on Delivery
+ORD-01130,21-05-2025,26-05-2025,CUST-001,Aarav Sharma,Corporate,West Bengal,Kolkata,East,P-007,Furniture,Storage,Bookshelf,6300,2,0.1,667.69,Net Banking
+ORD-01131,21-05-2025,25-05-2025,CUST-004,Ananya Patel,Consumer,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,19200,4,0,3476.56,Debit Card
+ORD-01132,20-09-2025,25-09-2025,CUST-002,Diya Reddy,Small Business,Gujarat,Ahmedabad,West,P-006,Furniture,Tables,Study Table,21080,4,0.15,2159.87,Credit Card
+ORD-01133,01-08-2025,02-08-2025,CUST-001,Aarav Sharma,Small Business,Gujarat,Ahmedabad,West,P-009,Office Supplies,Stationery,Pen Set,432,4,0.1,81.88,UPI
+ORD-01134,27-02-2025,02-03-2025,CUST-002,Diya Reddy,Small Business,Rajasthan,Jaipur,North,P-007,Furniture,Storage,Bookshelf,9450,3,0.1,1262.66,Credit Card
+ORD-01135,10-10-2025,15-10-2025,CUST-001,Aarav Sharma,Small Business,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1080,3,0.2,113.26,Net Banking
+ORD-01136,15-04-2025,16-04-2025,CUST-010,Aadhya Iyer,Corporate,Gujarat,Ahmedabad,West,P-003,Electronics,Phones,Smartphone,29000,2,0,4360.47,UPI
+ORD-01137,11-03-2025,12-03-2025,CUST-010,Aadhya Iyer,Small Business,West Bengal,Kolkata,East,P-008,Office Supplies,Stationery,Notebook Pack,144,1,0.2,21.84,Cash on Delivery
+ORD-01138,13-01-2025,18-01-2025,CUST-004,Ananya Patel,Corporate,Delhi,New Delhi,North,P-006,Furniture,Tables,Study Table,16740,3,0.1,636.04,Cash on Delivery
+ORD-01139,29-09-2025,04-10-2025,CUST-009,Arjun Das,Small Business,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,486,3,0.1,42.04,Cash on Delivery
+ORD-01140,01-03-2025,03-03-2025,CUST-004,Ananya Patel,Small Business,Rajasthan,Jaipur,North,P-005,Furniture,Chairs,Office Chair,4320,1,0.1,1000.84,Cash on Delivery
+ORD-01141,28-12-2025,29-12-2025,CUST-009,Arjun Das,Small Business,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,480,4,0,81.72,UPI
+ORD-01142,02-06-2025,06-06-2025,CUST-008,Myra Singh,Small Business,Telangana,Hyderabad,South,P-003,Electronics,Phones,Smartphone,23200,2,0.2,5083.57,Credit Card
+ORD-01143,29-05-2025,31-05-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-009,Office Supplies,Stationery,Pen Set,120,1,0,11.6,Credit Card
+ORD-01144,11-02-2025,13-02-2025,CUST-008,Myra Singh,Consumer,Tamil Nadu,Chennai,South,P-003,Electronics,Phones,Smartphone,23200,2,0.2,859.43,Credit Card
+ORD-01145,10-05-2025,12-05-2025,CUST-006,Saanvi Gupta,Small Business,Maharashtra,Mumbai,West,P-007,Furniture,Storage,Bookshelf,10500,3,0,1887,Debit Card
+ORD-01146,27-07-2025,29-07-2025,CUST-007,Aditya Nair,Corporate,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,342,3,0.05,30.02,Debit Card
+ORD-01147,30-04-2025,05-05-2025,CUST-012,Kiara Joshi,Small Business,Kerala,Kochi,South,P-001,Electronics,Accessories,Wireless Mouse,2600,4,0,162.7,Net Banking
+ORD-01148,20-10-2025,25-10-2025,CUST-006,Saanvi Gupta,Small Business,Telangana,Hyderabad,South,P-005,Furniture,Chairs,Office Chair,19200,5,0.2,2018.28,Credit Card
+ORD-01149,18-08-2025,20-08-2025,CUST-010,Aadhya Iyer,Small Business,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,720,4,0,45.18,Credit Card
+ORD-01150,15-02-2025,20-02-2025,CUST-003,Ishaan Kumar,Corporate,Karnataka,Bengaluru,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,1022.23,Cash on Delivery
+ORD-01151,12-07-2025,17-07-2025,CUST-005,Vihaan Rao,Corporate,Uttar Pradesh,Lucknow,North,P-005,Furniture,Chairs,Office Chair,19200,4,0,2794.18,Cash on Delivery
+ORD-01152,23-10-2025,28-10-2025,CUST-004,Ananya Patel,Consumer,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,570,5,0.05,109.39,Net Banking
+ORD-01153,28-09-2025,29-09-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,59.59,Net Banking
+ORD-01154,06-08-2025,10-08-2025,CUST-002,Diya Reddy,Corporate,Uttar Pradesh,Lucknow,North,P-004,Electronics,Audio,Bluetooth Headphones,7480,4,0.15,834.21,Debit Card
+ORD-01155,03-03-2025,06-03-2025,CUST-007,Aditya Nair,Consumer,Tamil Nadu,Chennai,South,P-005,Furniture,Chairs,Office Chair,7680,2,0.2,628.18,Cash on Delivery
+ORD-01156,21-09-2025,27-09-2025,CUST-009,Arjun Das,Consumer,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,39150,3,0.1,6412.44,Net Banking
+ORD-01157,25-07-2025,29-07-2025,CUST-001,Aarav Sharma,Small Business,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,450,1,0,86.24,Debit Card
+ORD-01158,06-08-2025,12-08-2025,CUST-007,Aditya Nair,Small Business,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,5950,2,0.15,1024.63,Net Banking
+ORD-01159,21-11-2025,27-11-2025,CUST-012,Kiara Joshi,Small Business,Kerala,Kochi,South,P-009,Office Supplies,Stationery,Pen Set,288,3,0.2,12.63,Net Banking
+ORD-01160,24-06-2025,26-06-2025,CUST-006,Saanvi Gupta,Consumer,Telangana,Hyderabad,South,P-009,Office Supplies,Stationery,Pen Set,216,2,0.1,23.32,Cash on Delivery
+ORD-01161,06-03-2025,11-03-2025,CUST-004,Ananya Patel,Small Business,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,13680,3,0.05,843.78,Debit Card
+ORD-01162,05-03-2025,09-03-2025,CUST-003,Ishaan Kumar,Small Business,Kerala,Kochi,South,P-007,Furniture,Storage,Bookshelf,9450,3,0.1,1792.88,Credit Card
+ORD-01163,14-12-2025,16-12-2025,CUST-009,Arjun Das,Small Business,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,43500,3,0,9315.19,UPI
+ORD-01164,15-09-2025,19-09-2025,CUST-010,Aadhya Iyer,Corporate,Telangana,Hyderabad,South,P-010,Office Supplies,Paper,A4 Paper Ream,1280,5,0.2,95.85,Net Banking
+ORD-01165,18-08-2025,20-08-2025,CUST-012,Kiara Joshi,Corporate,Rajasthan,Jaipur,North,P-004,Electronics,Audio,Bluetooth Headphones,6600,3,0,336.84,UPI
+ORD-01166,05-04-2025,10-04-2025,CUST-012,Kiara Joshi,Consumer,Telangana,Hyderabad,South,P-002,Electronics,Accessories,Bluetooth Keyboard,5400,5,0.1,1049.64,Cash on Delivery
+ORD-01167,23-05-2025,29-05-2025,CUST-011,Reyansh Mehta,Consumer,West Bengal,Kolkata,East,P-009,Office Supplies,Stationery,Pen Set,540,5,0.1,99.16,Cash on Delivery
+ORD-01168,12-07-2025,13-07-2025,CUST-007,Aditya Nair,Consumer,Karnataka,Bengaluru,South,P-008,Office Supplies,Stationery,Notebook Pack,855,5,0.05,175.12,UPI
+ORD-01169,12-07-2025,16-07-2025,CUST-004,Ananya Patel,Corporate,West Bengal,Kolkata,East,P-001,Electronics,Accessories,Wireless Mouse,520,1,0.2,10.97,Net Banking
+ORD-01170,20-12-2025,24-12-2025,CUST-009,Arjun Das,Consumer,Kerala,Kochi,South,P-003,Electronics,Phones,Smartphone,29000,2,0,1606.23,Debit Card
+ORD-01171,24-12-2025,29-12-2025,CUST-007,Aditya Nair,Consumer,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,3420,2,0.05,214.06,Debit Card
+ORD-01172,02-04-2025,06-04-2025,CUST-004,Ananya Patel,Corporate,Telangana,Hyderabad,South,P-008,Office Supplies,Stationery,Notebook Pack,612,4,0.15,16.95,Credit Card
+ORD-01173,15-02-2025,19-02-2025,CUST-004,Ananya Patel,Small Business,Delhi,New Delhi,North,P-003,Electronics,Phones,Smartphone,13050,1,0.1,724.78,Net Banking
+ORD-01174,05-12-2025,06-12-2025,CUST-004,Ananya Patel,Corporate,Tamil Nadu,Chennai,South,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,120.71,Credit Card
+ORD-01175,18-12-2025,19-12-2025,CUST-002,Diya Reddy,Corporate,Rajasthan,Jaipur,North,P-012,Electronics,Accessories,USB-C Hub,3600,2,0,547.21,Credit Card
+ORD-01176,22-03-2025,26-03-2025,CUST-012,Kiara Joshi,Consumer,Maharashtra,Mumbai,West,P-012,Electronics,Accessories,USB-C Hub,3420,2,0.05,230.89,Credit Card
+ORD-01177,21-02-2025,27-02-2025,CUST-004,Ananya Patel,Small Business,Kerala,Kochi,South,P-011,Office Supplies,Accessories,Desk Organizer,1282.5,3,0.05,98.25,UPI
+ORD-01178,23-01-2025,26-01-2025,CUST-001,Aarav Sharma,Corporate,Karnataka,Bengaluru,South,P-004,Electronics,Audio,Bluetooth Headphones,3740,2,0.15,641.17,Cash on Delivery
+ORD-01179,16-09-2025,17-09-2025,CUST-005,Vihaan Rao,Corporate,Telangana,Hyderabad,South,P-006,Furniture,Tables,Study Table,24800,4,0,2745.77,Debit Card
+ORD-01180,18-06-2025,23-06-2025,CUST-003,Ishaan Kumar,Consumer,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,512,2,0.2,22.08,Cash on Delivery
+ORD-01181,03-11-2025,06-11-2025,CUST-010,Aadhya Iyer,Small Business,Tamil Nadu,Chennai,South,P-010,Office Supplies,Paper,A4 Paper Ream,1280,4,0,225.94,Net Banking
+ORD-01182,10-04-2025,11-04-2025,CUST-003,Ishaan Kumar,Small Business,Tamil Nadu,Chennai,South,P-009,Office Supplies,Stationery,Pen Set,120,1,0,17.52,Debit Card
+ORD-01183,08-10-2025,14-10-2025,CUST-007,Aditya Nair,Consumer,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1800,4,0,262.4,Credit Card
+ORD-01184,04-01-2025,10-01-2025,CUST-001,Aarav Sharma,Small Business,Uttar Pradesh,Lucknow,North,P-003,Electronics,Phones,Smartphone,29000,2,0,4767.03,UPI
+ORD-01185,17-01-2025,23-01-2025,CUST-010,Aadhya Iyer,Corporate,Maharashtra,Mumbai,West,P-004,Electronics,Audio,Bluetooth Headphones,7920,4,0.1,811.77,UPI
+ORD-01186,02-08-2025,07-08-2025,CUST-012,Kiara Joshi,Corporate,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,6480,4,0.1,1272.07,Cash on Delivery
+ORD-01187,09-09-2025,15-09-2025,CUST-008,Myra Singh,Corporate,Delhi,New Delhi,North,P-005,Furniture,Chairs,Office Chair,8640,2,0.1,992.14,UPI
+ORD-01188,13-11-2025,15-11-2025,CUST-004,Ananya Patel,Small Business,West Bengal,Kolkata,East,P-012,Electronics,Accessories,USB-C Hub,2880,2,0.2,240.27,Debit Card
+ORD-01189,22-04-2025,28-04-2025,CUST-011,Reyansh Mehta,Small Business,Delhi,New Delhi,North,P-011,Office Supplies,Accessories,Desk Organizer,1215,3,0.1,74.23,Debit Card
+ORD-01190,05-09-2025,09-09-2025,CUST-001,Aarav Sharma,Small Business,Delhi,New Delhi,North,P-004,Electronics,Audio,Bluetooth Headphones,2200,1,0,423.01,UPI
+ORD-01191,18-09-2025,20-09-2025,CUST-008,Myra Singh,Corporate,Maharashtra,Mumbai,West,P-006,Furniture,Tables,Study Table,24800,4,0,5465.9,Net Banking
+ORD-01192,06-10-2025,09-10-2025,CUST-002,Diya Reddy,Consumer,Maharashtra,Mumbai,West,P-005,Furniture,Chairs,Office Chair,17280,4,0.1,2534.91,Net Banking
+ORD-01193,31-07-2025,06-08-2025,CUST-001,Aarav Sharma,Small Business,Kerala,Kochi,South,P-012,Electronics,Accessories,USB-C Hub,8100,5,0.1,1669.91,Cash on Delivery
+ORD-01194,02-03-2025,08-03-2025,CUST-006,Saanvi Gupta,Corporate,Karnataka,Bengaluru,South,P-003,Electronics,Phones,Smartphone,41325,3,0.05,6473.34,Net Banking
+ORD-01195,02-06-2025,05-06-2025,CUST-001,Aarav Sharma,Corporate,Telangana,Hyderabad,South,P-012,Electronics,Accessories,USB-C Hub,7200,4,0,1129.75,UPI
+ORD-01196,19-07-2025,20-07-2025,CUST-003,Ishaan Kumar,Consumer,Tamil Nadu,Chennai,South,P-007,Furniture,Storage,Bookshelf,12600,4,0.1,1344.16,UPI
+ORD-01197,22-12-2025,28-12-2025,CUST-005,Vihaan Rao,Small Business,Kerala,Kochi,South,P-002,Electronics,Accessories,Bluetooth Keyboard,6000,5,0,610.62,Debit Card
+ORD-01198,11-05-2025,13-05-2025,CUST-005,Vihaan Rao,Corporate,Maharashtra,Mumbai,West,P-009,Office Supplies,Stationery,Pen Set,114,1,0.05,10.79,Credit Card
+ORD-01199,29-08-2025,01-09-2025,CUST-004,Ananya Patel,Consumer,West Bengal,Kolkata,East,P-002,Electronics,Accessories,Bluetooth Keyboard,3600,3,0,578.78,Debit Card
+ORD-01200,15-12-2025,19-12-2025,CUST-005,Vihaan Rao,Small Business,Maharashtra,Mumbai,West,P-010,Office Supplies,Paper,A4 Paper Ream,272,1,0.15,45.82,Net Banking
